@@ -1,0 +1,188 @@
+{
+  "doc_id": "doc_04",
+  "type": "discharge_summary",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Park, Bill",
+      "category": "name",
+      "start": 54,
+      "end": 64
+    },
+    {
+      "text": "935-9766",
+      "category": "mrn",
+      "start": 77,
+      "end": 85
+    },
+    {
+      "text": "June 28",
+      "category": "date",
+      "start": 91,
+      "end": 98
+    },
+    {
+      "text": "5880 Cranberry Hill Road",
+      "category": "geographic",
+      "start": 132,
+      "end": 156
+    },
+    {
+      "text": "Westbrook",
+      "category": "geographic",
+      "start": 158,
+      "end": 167
+    },
+    {
+      "text": "Ashford County",
+      "category": "geographic",
+      "start": 169,
+      "end": 183
+    },
+    {
+      "text": "00373",
+      "category": "geographic",
+      "start": 188,
+      "end": 193
+    },
+    {
+      "text": "886.555.0187",
+      "category": "telephone",
+      "start": 201,
+      "end": 213
+    },
+    {
+      "text": "ZVW668641858",
+      "category": "health_plan_id",
+      "start": 234,
+      "end": 246
+    },
+    {
+      "text": "November 6",
+      "category": "date",
+      "start": 258,
+      "end": 268
+    },
+    {
+      "text": "03/12/1936",
+      "category": "date",
+      "start": 284,
+      "end": 294
+    },
+    {
+      "text": "Dr. Eugene Young",
+      "category": "name",
+      "start": 306,
+      "end": 322
+    },
+    {
+      "text": "Bill",
+      "category": "name",
+      "start": 365,
+      "end": 369
+    },
+    {
+      "text": "Bill",
+      "category": "name",
+      "start": 784,
+      "end": 788
+    },
+    {
+      "text": "Dr. Young",
+      "category": "name",
+      "start": 911,
+      "end": 920
+    },
+    {
+      "text": "June 27",
+      "category": "date",
+      "start": 934,
+      "end": 941
+    },
+    {
+      "text": "http://mychart.example.net/share/jyztpz",
+      "category": "url",
+      "start": 964,
+      "end": 1003
+    },
+    {
+      "text": "396.555.0194",
+      "category": "telephone",
+      "start": 1021,
+      "end": 1033
+    },
+    {
+      "text": "833.555.0100",
+      "category": "fax",
+      "start": 1052,
+      "end": 1064
+    },
+    {
+      "text": "Eugene Young, MD",
+      "category": "name",
+      "start": 1078,
+      "end": 1094
+    },
+    {
+      "text": "the 7th of November",
+      "category": "date",
+      "start": 1098,
+      "end": 1117
+    },
+    {
+      "text": "198.51.100.17",
+      "category": "ip_address",
+      "start": 1148,
+      "end": 1161
+    },
+    {
+      "text": "bill.park717",
+      "category": "other_unique_id",
+      "start": 1188,
+      "end": 1200
+    },
+    {
+      "text": "PVT-0971376",
+      "category": "biometric_id",
+      "start": 1231,
+      "end": 1242
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Bell's palsy",
+      "start": 405,
+      "end": 417
+    },
+    {
+      "text": "apixaban",
+      "start": 513,
+      "end": 521
+    },
+    {
+      "text": "warfarin",
+      "start": 526,
+      "end": 534
+    },
+    {
+      "text": "Mini-Mental State Examination",
+      "start": 664,
+      "end": 693
+    },
+    {
+      "text": "echo",
+      "start": 741,
+      "end": 745
+    },
+    {
+      "text": "warfarin",
+      "start": 856,
+      "end": 864
+    },
+    {
+      "text": "metformin",
+      "start": 878,
+      "end": 887
+    }
+  ]
+}

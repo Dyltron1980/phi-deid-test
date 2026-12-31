@@ -1,0 +1,114 @@
+{
+  "doc_id": "doc_20",
+  "type": "referral_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "May 6, 2003",
+      "category": "date",
+      "start": 60,
+      "end": 71
+    },
+    {
+      "text": "Dr. Terrence Gundersen",
+      "category": "name",
+      "start": 73,
+      "end": 95
+    },
+    {
+      "text": "Priya Delgado",
+      "category": "name",
+      "start": 129,
+      "end": 142
+    },
+    {
+      "text": "1993-04-21",
+      "category": "date",
+      "start": 148,
+      "end": 158
+    },
+    {
+      "text": "299-7070",
+      "category": "mrn",
+      "start": 164,
+      "end": 172
+    },
+    {
+      "text": "Dr. Gundersen",
+      "category": "name",
+      "start": 179,
+      "end": 192
+    },
+    {
+      "text": "Priya Delgado",
+      "category": "name",
+      "start": 216,
+      "end": 229
+    },
+    {
+      "text": "93",
+      "category": "age_over_89",
+      "start": 233,
+      "end": 235
+    },
+    {
+      "text": "Priya",
+      "category": "name",
+      "start": 392,
+      "end": 397
+    },
+    {
+      "text": "2105550163",
+      "category": "telephone",
+      "start": 416,
+      "end": 426
+    },
+    {
+      "text": "priya.delgado@example.com",
+      "category": "email",
+      "start": 430,
+      "end": 455
+    },
+    {
+      "text": "153.555.0113",
+      "category": "fax",
+      "start": 502,
+      "end": 514
+    },
+    {
+      "text": "Darnell Lindqvist, MD",
+      "category": "name",
+      "start": 528,
+      "end": 549
+    },
+    {
+      "text": "OH125399",
+      "category": "license_number",
+      "start": 562,
+      "end": 570
+    },
+    {
+      "text": "1200702835",
+      "category": "other_unique_id",
+      "start": 575,
+      "end": 585
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Meniere's disease",
+      "start": 295,
+      "end": 312
+    },
+    {
+      "text": "metoprolol",
+      "start": 369,
+      "end": 379
+    },
+    {
+      "text": "warfarin",
+      "start": 381,
+      "end": 389
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "doc_id": "doc_35",
+  "type": "therapy_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Melody Baker",
+      "category": "name",
+      "start": 49,
+      "end": 61
+    },
+    {
+      "text": "11-19-50",
+      "category": "date",
+      "start": 71,
+      "end": 79
+    },
+    {
+      "text": "Harold Whitfield, LCSW",
+      "category": "name",
+      "start": 94,
+      "end": 116
+    },
+    {
+      "text": "Melody",
+      "category": "name",
+      "start": 118,
+      "end": 124
+    },
+    {
+      "text": "Clifford",
+      "category": "name",
+      "start": 184,
+      "end": 192
+    },
+    {
+      "text": "Melody",
+      "category": "name",
+      "start": 259,
+      "end": 265
+    },
+    {
+      "text": "Mr. Baker",
+      "category": "name",
+      "start": 403,
+      "end": 412
+    },
+    {
+      "text": "September 9",
+      "category": "date",
+      "start": 500,
+      "end": 511
+    },
+    {
+      "text": "(454) 555-0161",
+      "category": "telephone",
+      "start": 522,
+      "end": 536
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "hope",
+      "start": 284,
+      "end": 288
+    },
+    {
+      "text": "baker",
+      "start": 367,
+      "end": 372
+    },
+    {
+      "text": "May",
+      "start": 455,
+      "end": 458
+    }
+  ]
+}

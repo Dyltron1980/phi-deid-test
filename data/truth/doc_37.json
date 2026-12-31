@@ -1,0 +1,86 @@
+{
+  "doc_id": "doc_37",
+  "type": "therapy_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "April Mason",
+      "category": "name",
+      "start": 49,
+      "end": 60
+    },
+    {
+      "text": "July 4, 1982",
+      "category": "date",
+      "start": 70,
+      "end": 82
+    },
+    {
+      "text": "Margaret Park, LCSW",
+      "category": "name",
+      "start": 97,
+      "end": 116
+    },
+    {
+      "text": "April",
+      "category": "name",
+      "start": 118,
+      "end": 123
+    },
+    {
+      "text": "Darnell",
+      "category": "name",
+      "start": 186,
+      "end": 193
+    },
+    {
+      "text": "April",
+      "category": "name",
+      "start": 260,
+      "end": 265
+    },
+    {
+      "text": "90",
+      "category": "age_over_89",
+      "start": 359,
+      "end": 361
+    },
+    {
+      "text": "7736 Kestrel Boulevard",
+      "category": "geographic",
+      "start": 391,
+      "end": 413
+    },
+    {
+      "text": "Millbrook",
+      "category": "geographic",
+      "start": 417,
+      "end": 426
+    },
+    {
+      "text": "VP-966614",
+      "category": "biometric_id",
+      "start": 457,
+      "end": 466
+    },
+    {
+      "text": "June 22",
+      "category": "date",
+      "start": 533,
+      "end": 540
+    },
+    {
+      "text": "619.555.0182",
+      "category": "telephone",
+      "start": 551,
+      "end": 563
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "hope",
+      "start": 284,
+      "end": 288
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "doc_id": "doc_38",
+  "type": "ocr_messy",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Pearl Fields",
+      "category": "name",
+      "start": 54,
+      "end": 66
+    },
+    {
+      "text": "935-2009",
+      "category": "mrn",
+      "start": 76,
+      "end": 84
+    },
+    {
+      "text": "01/07/1931",
+      "category": "date",
+      "start": 90,
+      "end": 100
+    },
+    {
+      "text": "8/26/1975",
+      "category": "date",
+      "start": 114,
+      "end": 123
+    },
+    {
+      "text": "6032 Sycamore Court",
+      "category": "geographic",
+      "start": 130,
+      "end": 149
+    },
+    {
+      "text": "Ashland",
+      "category": "geographic",
+      "start": 151,
+      "end": 158
+    },
+    {
+      "text": "62575-7270",
+      "category": "geographic",
+      "start": 159,
+      "end": 169
+    },
+    {
+      "text": "515-555-0188",
+      "category": "telephone",
+      "start": 175,
+      "end": 187
+    },
+    {
+      "text": "391-555-0144",
+      "category": "fax",
+      "start": 196,
+      "end": 208
+    },
+    {
+      "text": "94",
+      "category": "age_over_89",
+      "start": 277,
+      "end": 279
+    },
+    {
+      "text": "2/21/1990",
+      "category": "date",
+      "start": 296,
+      "end": 305
+    },
+    {
+      "text": "Carol",
+      "category": "name",
+      "start": 328,
+      "end": 333
+    },
+    {
+      "text": "Dr. Terrence Frost",
+      "category": "name",
+      "start": 344,
+      "end": 362
+    },
+    {
+      "text": "pearl_fields25@example.net",
+      "category": "email",
+      "start": 372,
+      "end": 398
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Parkinson's disease",
+      "start": 213,
+      "end": 232
+    },
+    {
+      "text": "furosemide",
+      "start": 246,
+      "end": 256
+    },
+    {
+      "text": "metoprolol",
+      "start": 258,
+      "end": 268
+    }
+  ]
+}

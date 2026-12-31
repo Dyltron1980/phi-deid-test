@@ -1,0 +1,83 @@
+{
+  "doc_id": "doc_14",
+  "type": "progress_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "2 Nov 1995",
+      "category": "date",
+      "start": 31,
+      "end": 41
+    },
+    {
+      "text": "Samuel Young",
+      "category": "name",
+      "start": 64,
+      "end": 76
+    },
+    {
+      "text": "D56759806",
+      "category": "mrn",
+      "start": 83,
+      "end": 92
+    },
+    {
+      "text": "09-19-08",
+      "category": "date",
+      "start": 99,
+      "end": 107
+    },
+    {
+      "text": "Samuel",
+      "category": "name",
+      "start": 112,
+      "end": 118
+    },
+    {
+      "text": "June 20",
+      "category": "date",
+      "start": 419,
+      "end": 426
+    },
+    {
+      "text": "https://portal.example.org/patients/366488",
+      "category": "url",
+      "start": 469,
+      "end": 511
+    },
+    {
+      "text": "INT-76088",
+      "category": "other_unique_id",
+      "start": 528,
+      "end": 537
+    },
+    {
+      "text": "2048558335",
+      "category": "account_number",
+      "start": 569,
+      "end": 579
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Denies",
+      "start": 168,
+      "end": 174
+    },
+    {
+      "text": "amlodipine",
+      "start": 234,
+      "end": 244
+    },
+    {
+      "text": "Will",
+      "start": 304,
+      "end": 308
+    },
+    {
+      "text": "Parkinson's disease",
+      "start": 326,
+      "end": 345
+    }
+  ]
+}

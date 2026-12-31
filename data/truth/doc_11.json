@@ -1,0 +1,95 @@
+{
+  "doc_id": "doc_11",
+  "type": "progress_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "2005-10-16",
+      "category": "date",
+      "start": 31,
+      "end": 41
+    },
+    {
+      "text": "Samuel Moreau",
+      "category": "name",
+      "start": 64,
+      "end": 77
+    },
+    {
+      "text": "9988105",
+      "category": "mrn",
+      "start": 84,
+      "end": 91
+    },
+    {
+      "text": "Aug 25, 1937",
+      "category": "date",
+      "start": 98,
+      "end": 110
+    },
+    {
+      "text": "Samuel",
+      "category": "name",
+      "start": 115,
+      "end": 121
+    },
+    {
+      "text": "March 23",
+      "category": "date",
+      "start": 418,
+      "end": 426
+    },
+    {
+      "text": "http://mychart.example.net/share/asdrjd",
+      "category": "url",
+      "start": 469,
+      "end": 508
+    },
+    {
+      "text": "Leonard Ellison, RN",
+      "category": "name",
+      "start": 517,
+      "end": 536
+    },
+    {
+      "text": "570-555-0134",
+      "category": "telephone",
+      "start": 554,
+      "end": 566
+    },
+    {
+      "text": "patient_face_1191.jpg",
+      "category": "photo_reference",
+      "start": 605,
+      "end": 626
+    },
+    {
+      "text": "RS760616",
+      "category": "biometric_id",
+      "start": 662,
+      "end": 670
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Denies",
+      "start": 170,
+      "end": 176
+    },
+    {
+      "text": "metoprolol",
+      "start": 236,
+      "end": 246
+    },
+    {
+      "text": "Will",
+      "start": 306,
+      "end": 310
+    },
+    {
+      "text": "Hodgkin lymphoma",
+      "start": 328,
+      "end": 344
+    }
+  ]
+}

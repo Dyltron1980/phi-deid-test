@@ -1,0 +1,20 @@
+NORTHGATE COMMUNITY HOSPITAL
+DISCHARGE SUMMARY
+
+Patient: Mason, Mark        MRN: B94620254
+DOB: 3/5/1939        Age: 52   Sex: M
+Address: 7115 Pemberly Street, Glenwood, Wexford County, NY 23323-5689
+Phone: (791) 555-0163     Health plan ID: TTM509681412
+Admission: 05-22-72     Discharge: 05-04-38
+Attending: Dr. Harold Moreau
+
+CHIEF COMPLAINT: Shortness of breath.
+
+HISTORY: Mark is a 52-year-old with a history of Hodgkin lymphoma, hypertension and type 2 diabetes, admitted after 2 days of symptoms. Home medications include gabapentin and gabapentin. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. Mini-Mental State Examination documented on day 1. Cardiology was consulted; echo showed EF 30%. Condition improved and Mark was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: insulin glargine 40 mg daily; levothyroxine daily.
+
+FOLLOW-UP: See Dr. Moreau in clinic on September 13. Records available at http://mychart.example.net/share/drckfp. Questions: call +1 417 555 0132 or fax records to 190.555.0121.
+Dictated by Harold Moreau, MD on May 4, 1948. Transcribed from workstation 192.0.2.175.

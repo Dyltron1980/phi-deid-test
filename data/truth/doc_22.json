@@ -1,0 +1,91 @@
+{
+  "doc_id": "doc_22",
+  "type": "lab_report",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "FONTAINE, INGRID",
+      "category": "name",
+      "start": 63,
+      "end": 79
+    },
+    {
+      "text": "E80439360",
+      "category": "mrn",
+      "start": 98,
+      "end": 107
+    },
+    {
+      "text": "12/16/1935",
+      "category": "date",
+      "start": 128,
+      "end": 138
+    },
+    {
+      "text": "May 27, 1975",
+      "category": "date",
+      "start": 155,
+      "end": 167
+    },
+    {
+      "text": "Harold Stone, MD",
+      "category": "name",
+      "start": 187,
+      "end": 203
+    },
+    {
+      "text": "PG09560006",
+      "category": "other_unique_id",
+      "start": 217,
+      "end": 227
+    },
+    {
+      "text": "SN-LF405069",
+      "category": "device_id",
+      "start": 540,
+      "end": 551
+    },
+    {
+      "text": "198.51.100.188",
+      "category": "ip_address",
+      "start": 600,
+      "end": 614
+    },
+    {
+      "text": "CLD-28587",
+      "category": "license_number",
+      "start": 637,
+      "end": 646
+    },
+    {
+      "text": "9319 Pemberly Street",
+      "category": "geographic",
+      "start": 667,
+      "end": 687
+    },
+    {
+      "text": "Lakeside",
+      "category": "geographic",
+      "start": 689,
+      "end": 697
+    },
+    {
+      "text": "85826-7266",
+      "category": "geographic",
+      "start": 698,
+      "end": 708
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Specimen",
+      "start": 108,
+      "end": 116
+    },
+    {
+      "text": "Specimen",
+      "start": 502,
+      "end": 510
+    }
+  ]
+}

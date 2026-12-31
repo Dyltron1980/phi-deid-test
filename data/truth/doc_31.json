@@ -1,0 +1,122 @@
+{
+  "doc_id": "doc_31",
+  "type": "insurance_claim_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "February 25, 1954",
+      "category": "date",
+      "start": 41,
+      "end": 58
+    },
+    {
+      "text": "Bob Black",
+      "category": "name",
+      "start": 60,
+      "end": 69
+    },
+    {
+      "text": "3272 Birchwood Drive",
+      "category": "geographic",
+      "start": 70,
+      "end": 90
+    },
+    {
+      "text": "Lakeside",
+      "category": "geographic",
+      "start": 91,
+      "end": 99
+    },
+    {
+      "text": "43632",
+      "category": "geographic",
+      "start": 104,
+      "end": 109
+    },
+    {
+      "text": "C4111970965",
+      "category": "health_plan_id",
+      "start": 122,
+      "end": 133
+    },
+    {
+      "text": "GRP-455999",
+      "category": "health_plan_id",
+      "start": 148,
+      "end": 158
+    },
+    {
+      "text": "CLM164720960",
+      "category": "account_number",
+      "start": 173,
+      "end": 185
+    },
+    {
+      "text": "April 11",
+      "category": "date",
+      "start": 203,
+      "end": 211
+    },
+    {
+      "text": "Bob",
+      "category": "name",
+      "start": 218,
+      "end": 221
+    },
+    {
+      "text": "41643326531",
+      "category": "account_number",
+      "start": 370,
+      "end": 381
+    },
+    {
+      "text": "CERT-GS08168",
+      "category": "license_number",
+      "start": 421,
+      "end": 433
+    },
+    {
+      "text": "IMP318555776",
+      "category": "device_id",
+      "start": 465,
+      "end": 477
+    },
+    {
+      "text": "PM-GBJC2935",
+      "category": "device_id",
+      "start": 507,
+      "end": 518
+    },
+    {
+      "text": "6055550177",
+      "category": "telephone",
+      "start": 568,
+      "end": 578
+    },
+    {
+      "text": "9055550157",
+      "category": "fax",
+      "start": 597,
+      "end": 607
+    },
+    {
+      "text": "www.example.com/records/uw0666",
+      "category": "url",
+      "start": 618,
+      "end": 648
+    },
+    {
+      "text": "claims09@example.com",
+      "category": "email",
+      "start": 669,
+      "end": 689
+    },
+    {
+      "text": "Gloria Whitfield",
+      "category": "name",
+      "start": 703,
+      "end": 719
+    }
+  ],
+  "negatives_not_phi": []
+}

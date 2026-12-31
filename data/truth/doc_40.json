@@ -1,0 +1,67 @@
+{
+  "doc_id": "doc_40",
+  "type": "ocr_messy",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "March 28, 2012",
+      "category": "date",
+      "start": 36,
+      "end": 50
+    },
+    {
+      "text": "Penny Ferreira",
+      "category": "name",
+      "start": 57,
+      "end": 71
+    },
+    {
+      "text": "8 Apr 1964",
+      "category": "date",
+      "start": 79,
+      "end": 89
+    },
+    {
+      "text": "955-47-2134",
+      "category": "ssn",
+      "start": 94,
+      "end": 105
+    },
+    {
+      "text": "JB77859125",
+      "category": "health_plan_id",
+      "start": 116,
+      "end": 126
+    },
+    {
+      "text": "138-555-0115",
+      "category": "telephone",
+      "start": 220,
+      "end": 232
+    },
+    {
+      "text": "pferreira@example.org",
+      "category": "email",
+      "start": 238,
+      "end": 259
+    },
+    {
+      "text": "FP-CR75009",
+      "category": "biometric_id",
+      "start": 288,
+      "end": 298
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Crohn's disease",
+      "start": 150,
+      "end": 165
+    },
+    {
+      "text": "omeprazole",
+      "start": 191,
+      "end": 201
+    }
+  ]
+}

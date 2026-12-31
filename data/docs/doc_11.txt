@@ -1,0 +1,10 @@
+PROGRESS NOTE
+Date of service: 2005-10-16   Time: 9:45
+Patient: Samuel Moreau   MRN 9988105   DOB Aug 25, 1937
+
+S: Samuel reports improved fatigue over the past 4 weeks. Denies fever or chills. Symptoms are worse in the mornings. Takes metoprolol as prescribed.
+O: BP 146/66, HR 94, T 98.5 F. Lungs clear. Will recheck labs.
+A: Hodgkin lymphoma - stable. Hypertension - controlled.
+P: Continue current regimen. Return March 23. Patient asked to upload home readings to http://mychart.example.net/share/asdrjd.
+Nurse: Leonard Ellison, RN. Callback number 570-555-0134.
+Identification: full-face photograph patient_face_1191.jpg attached to chart; retinal scan ID RS760616.

@@ -1,0 +1,5 @@
+results/
+results_rules/
+results_union/
+__pycache__/
+*.pyc

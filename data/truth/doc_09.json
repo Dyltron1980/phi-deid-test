@@ -1,0 +1,88 @@
+{
+  "doc_id": "doc_09",
+  "type": "progress_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "February 17, 1995",
+      "category": "date",
+      "start": 31,
+      "end": 48
+    },
+    {
+      "text": "Dolores Ford",
+      "category": "name",
+      "start": 71,
+      "end": 83
+    },
+    {
+      "text": "1184193",
+      "category": "mrn",
+      "start": 90,
+      "end": 97
+    },
+    {
+      "text": "August 15, 1935",
+      "category": "date",
+      "start": 104,
+      "end": 119
+    },
+    {
+      "text": "Dolores",
+      "category": "name",
+      "start": 124,
+      "end": 131
+    },
+    {
+      "text": "January 14",
+      "category": "date",
+      "start": 437,
+      "end": 447
+    },
+    {
+      "text": "https://example.org/~hargrove",
+      "category": "url",
+      "start": 490,
+      "end": 519
+    },
+    {
+      "text": "April",
+      "category": "name",
+      "start": 552,
+      "end": 557
+    },
+    {
+      "text": "970 91 6403",
+      "category": "ssn",
+      "start": 612,
+      "end": 623
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Denies",
+      "start": 180,
+      "end": 186
+    },
+    {
+      "text": "insulin glargine",
+      "start": 246,
+      "end": 262
+    },
+    {
+      "text": "Will",
+      "start": 322,
+      "end": 326
+    },
+    {
+      "text": "Alzheimer's disease",
+      "start": 344,
+      "end": 363
+    },
+    {
+      "text": "May",
+      "start": 595,
+      "end": 598
+    }
+  ]
+}

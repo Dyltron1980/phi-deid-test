@@ -1,0 +1,194 @@
+{
+  "doc_id": "doc_06",
+  "type": "discharge_summary",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Banks, Frank",
+      "category": "name",
+      "start": 55,
+      "end": 67
+    },
+    {
+      "text": "T53225994",
+      "category": "mrn",
+      "start": 80,
+      "end": 89
+    },
+    {
+      "text": "the 16th of March",
+      "category": "date",
+      "start": 95,
+      "end": 112
+    },
+    {
+      "text": "1600 Birchwood Drive",
+      "category": "geographic",
+      "start": 146,
+      "end": 166
+    },
+    {
+      "text": "Cedar Falls",
+      "category": "geographic",
+      "start": 168,
+      "end": 179
+    },
+    {
+      "text": "Harlow County",
+      "category": "geographic",
+      "start": 181,
+      "end": 194
+    },
+    {
+      "text": "21312",
+      "category": "geographic",
+      "start": 199,
+      "end": 204
+    },
+    {
+      "text": "622.555.0195",
+      "category": "telephone",
+      "start": 212,
+      "end": 224
+    },
+    {
+      "text": "EAV404704964",
+      "category": "health_plan_id",
+      "start": 245,
+      "end": 257
+    },
+    {
+      "text": "the 3rd of May",
+      "category": "date",
+      "start": 269,
+      "end": 283
+    },
+    {
+      "text": "08/08/2020",
+      "category": "date",
+      "start": 299,
+      "end": 309
+    },
+    {
+      "text": "Dr. Linda Winter",
+      "category": "name",
+      "start": 321,
+      "end": 337
+    },
+    {
+      "text": "Frank",
+      "category": "name",
+      "start": 382,
+      "end": 387
+    },
+    {
+      "text": "Frank",
+      "category": "name",
+      "start": 802,
+      "end": 807
+    },
+    {
+      "text": "Dr. Winter",
+      "category": "name",
+      "start": 933,
+      "end": 943
+    },
+    {
+      "text": "June 4",
+      "category": "date",
+      "start": 957,
+      "end": 963
+    },
+    {
+      "text": "https://portal.example.org/patients/878392",
+      "category": "url",
+      "start": 986,
+      "end": 1028
+    },
+    {
+      "text": "(542) 555-0168",
+      "category": "telephone",
+      "start": 1046,
+      "end": 1060
+    },
+    {
+      "text": "639.555.0184",
+      "category": "fax",
+      "start": 1079,
+      "end": 1091
+    },
+    {
+      "text": "Linda Winter, MD",
+      "category": "name",
+      "start": 1105,
+      "end": 1121
+    },
+    {
+      "text": "1931-10-19",
+      "category": "date",
+      "start": 1125,
+      "end": 1135
+    },
+    {
+      "text": "203.0.113.47",
+      "category": "ip_address",
+      "start": 1166,
+      "end": 1178
+    },
+    {
+      "text": "Sylvia Hollingsworth",
+      "category": "name",
+      "start": 1199,
+      "end": 1219
+    },
+    {
+      "text": "805-555-0136",
+      "category": "telephone",
+      "start": 1221,
+      "end": 1233
+    },
+    {
+      "text": "765 SXP",
+      "category": "vehicle_id",
+      "start": 1269,
+      "end": 1276
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Tourette syndrome",
+      "start": 423,
+      "end": 440
+    },
+    {
+      "text": "levothyroxine",
+      "start": 536,
+      "end": 549
+    },
+    {
+      "text": "albuterol",
+      "start": 554,
+      "end": 563
+    },
+    {
+      "text": "CHA2DS2-VASc score",
+      "start": 693,
+      "end": 711
+    },
+    {
+      "text": "echo",
+      "start": 759,
+      "end": 763
+    },
+    {
+      "text": "prednisone",
+      "start": 875,
+      "end": 885
+    },
+    {
+      "text": "gabapentin",
+      "start": 899,
+      "end": 909
+    }
+  ]
+}

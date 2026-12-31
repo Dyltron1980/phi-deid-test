@@ -1,0 +1,73 @@
+{
+  "doc_id": "doc_26",
+  "type": "lab_report",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "DELGADO, PRIYA",
+      "category": "name",
+      "start": 62,
+      "end": 76
+    },
+    {
+      "text": "B71485060",
+      "category": "mrn",
+      "start": 95,
+      "end": 104
+    },
+    {
+      "text": "07-14-72",
+      "category": "date",
+      "start": 125,
+      "end": 133
+    },
+    {
+      "text": "Sep 17, 1979",
+      "category": "date",
+      "start": 149,
+      "end": 161
+    },
+    {
+      "text": "Joy Hunter, MD",
+      "category": "name",
+      "start": 181,
+      "end": 195
+    },
+    {
+      "text": "LL90961119",
+      "category": "other_unique_id",
+      "start": 209,
+      "end": 219
+    },
+    {
+      "text": "SN-LC853171",
+      "category": "device_id",
+      "start": 532,
+      "end": 543
+    },
+    {
+      "text": "203.0.113.245",
+      "category": "ip_address",
+      "start": 592,
+      "end": 605
+    },
+    {
+      "text": "CLD-36831",
+      "category": "license_number",
+      "start": 628,
+      "end": 637
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Specimen",
+      "start": 105,
+      "end": 113
+    },
+    {
+      "text": "Specimen",
+      "start": 494,
+      "end": 502
+    }
+  ]
+}

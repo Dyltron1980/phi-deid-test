@@ -1,0 +1,73 @@
+{
+  "doc_id": "doc_33",
+  "type": "therapy_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Gene Winter",
+      "category": "name",
+      "start": 49,
+      "end": 60
+    },
+    {
+      "text": "05-06-02",
+      "category": "date",
+      "start": 70,
+      "end": 78
+    },
+    {
+      "text": "Yolanda Pemberton, LCSW",
+      "category": "name",
+      "start": 93,
+      "end": 116
+    },
+    {
+      "text": "Gene",
+      "category": "name",
+      "start": 118,
+      "end": 122
+    },
+    {
+      "text": "Harold",
+      "category": "name",
+      "start": 182,
+      "end": 188
+    },
+    {
+      "text": "Gene",
+      "category": "name",
+      "start": 255,
+      "end": 259
+    },
+    {
+      "text": "Will",
+      "category": "name",
+      "start": 422,
+      "end": 426
+    },
+    {
+      "text": "June 15",
+      "category": "date",
+      "start": 485,
+      "end": 492
+    },
+    {
+      "text": "+1 703 555 0162",
+      "category": "telephone",
+      "start": 503,
+      "end": 518
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "hope",
+      "start": 278,
+      "end": 282
+    },
+    {
+      "text": "Will",
+      "start": 357,
+      "end": 361
+    }
+  ]
+}

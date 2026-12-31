@@ -1,0 +1,10 @@
+PROGRESS NOTE
+Date of service: February 17, 1995   Time: 9:00
+Patient: Dolores Ford   MRN 1184193   DOB August 15, 1935
+
+S: Dolores reports improved fatigue over the past 5 weeks. Denies fever or chills. Symptoms are worse in the mornings. Takes insulin glargine as prescribed.
+O: BP 150/70, HR 79, T 98.2 F. Lungs clear. Will recheck labs.
+A: Alzheimer's disease - stable. Hypertension - controlled.
+P: Continue current regimen. Return January 14. Patient asked to upload home readings to https://example.org/~hargrove.
+Patient mentioned her daughter April will drive her; the next visit is in May.
+Patient SSN 970 91 6403 confirmed for billing.

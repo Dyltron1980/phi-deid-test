@@ -1,0 +1,176 @@
+{
+  "doc_id": "doc_02",
+  "type": "discharge_summary",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Mason, Mark",
+      "category": "name",
+      "start": 57,
+      "end": 68
+    },
+    {
+      "text": "B94620254",
+      "category": "mrn",
+      "start": 81,
+      "end": 90
+    },
+    {
+      "text": "3/5/1939",
+      "category": "date",
+      "start": 96,
+      "end": 104
+    },
+    {
+      "text": "7115 Pemberly Street",
+      "category": "geographic",
+      "start": 138,
+      "end": 158
+    },
+    {
+      "text": "Glenwood",
+      "category": "geographic",
+      "start": 160,
+      "end": 168
+    },
+    {
+      "text": "Wexford County",
+      "category": "geographic",
+      "start": 170,
+      "end": 184
+    },
+    {
+      "text": "23323-5689",
+      "category": "geographic",
+      "start": 189,
+      "end": 199
+    },
+    {
+      "text": "(791) 555-0163",
+      "category": "telephone",
+      "start": 207,
+      "end": 221
+    },
+    {
+      "text": "TTM509681412",
+      "category": "health_plan_id",
+      "start": 242,
+      "end": 254
+    },
+    {
+      "text": "05-22-72",
+      "category": "date",
+      "start": 266,
+      "end": 274
+    },
+    {
+      "text": "05-04-38",
+      "category": "date",
+      "start": 290,
+      "end": 298
+    },
+    {
+      "text": "Dr. Harold Moreau",
+      "category": "name",
+      "start": 310,
+      "end": 327
+    },
+    {
+      "text": "Mark",
+      "category": "name",
+      "start": 377,
+      "end": 381
+    },
+    {
+      "text": "Mark",
+      "category": "name",
+      "start": 804,
+      "end": 808
+    },
+    {
+      "text": "Dr. Moreau",
+      "category": "name",
+      "start": 943,
+      "end": 953
+    },
+    {
+      "text": "September 13",
+      "category": "date",
+      "start": 967,
+      "end": 979
+    },
+    {
+      "text": "http://mychart.example.net/share/drckfp",
+      "category": "url",
+      "start": 1002,
+      "end": 1041
+    },
+    {
+      "text": "+1 417 555 0132",
+      "category": "telephone",
+      "start": 1059,
+      "end": 1074
+    },
+    {
+      "text": "190.555.0121",
+      "category": "fax",
+      "start": 1093,
+      "end": 1105
+    },
+    {
+      "text": "Harold Moreau, MD",
+      "category": "name",
+      "start": 1119,
+      "end": 1136
+    },
+    {
+      "text": "May 4, 1948",
+      "category": "date",
+      "start": 1140,
+      "end": 1151
+    },
+    {
+      "text": "192.0.2.175",
+      "category": "ip_address",
+      "start": 1182,
+      "end": 1193
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Hodgkin lymphoma",
+      "start": 417,
+      "end": 433
+    },
+    {
+      "text": "gabapentin",
+      "start": 529,
+      "end": 539
+    },
+    {
+      "text": "gabapentin",
+      "start": 544,
+      "end": 554
+    },
+    {
+      "text": "Mini-Mental State Examination",
+      "start": 684,
+      "end": 713
+    },
+    {
+      "text": "echo",
+      "start": 761,
+      "end": 765
+    },
+    {
+      "text": "insulin glargine",
+      "start": 876,
+      "end": 892
+    },
+    {
+      "text": "levothyroxine",
+      "start": 906,
+      "end": 919
+    }
+  ]
+}

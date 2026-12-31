@@ -1,0 +1,85 @@
+{
+  "doc_id": "doc_21",
+  "type": "lab_report",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "MOON, MARK",
+      "category": "name",
+      "start": 60,
+      "end": 70
+    },
+    {
+      "text": "3107529",
+      "category": "mrn",
+      "start": 89,
+      "end": 96
+    },
+    {
+      "text": "5 Aug 2014",
+      "category": "date",
+      "start": 117,
+      "end": 127
+    },
+    {
+      "text": "January 15",
+      "category": "date",
+      "start": 143,
+      "end": 153
+    },
+    {
+      "text": "Eugene Black, MD",
+      "category": "name",
+      "start": 173,
+      "end": 189
+    },
+    {
+      "text": "JH78418471",
+      "category": "other_unique_id",
+      "start": 203,
+      "end": 213
+    },
+    {
+      "text": "SN-ZJ048808",
+      "category": "device_id",
+      "start": 526,
+      "end": 537
+    },
+    {
+      "text": "198.51.100.4",
+      "category": "ip_address",
+      "start": 586,
+      "end": 598
+    },
+    {
+      "text": "CLD-60483",
+      "category": "license_number",
+      "start": 621,
+      "end": 630
+    },
+    {
+      "text": "front_facing_photo_166.jpg",
+      "category": "photo_reference",
+      "start": 650,
+      "end": 676
+    },
+    {
+      "text": "TAT-8887",
+      "category": "other_unique_id",
+      "start": 771,
+      "end": 779
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Specimen",
+      "start": 97,
+      "end": 105
+    },
+    {
+      "text": "Specimen",
+      "start": 488,
+      "end": 496
+    }
+  ]
+}

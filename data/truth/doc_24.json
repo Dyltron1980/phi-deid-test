@@ -1,0 +1,73 @@
+{
+  "doc_id": "doc_24",
+  "type": "lab_report",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "WOODS, CAROL",
+      "category": "name",
+      "start": 62,
+      "end": 74
+    },
+    {
+      "text": "4863741",
+      "category": "mrn",
+      "start": 93,
+      "end": 100
+    },
+    {
+      "text": "the 22nd of July",
+      "category": "date",
+      "start": 121,
+      "end": 137
+    },
+    {
+      "text": "1948-11-11",
+      "category": "date",
+      "start": 154,
+      "end": 164
+    },
+    {
+      "text": "Rosalind Gundersen, MD",
+      "category": "name",
+      "start": 184,
+      "end": 206
+    },
+    {
+      "text": "TJ87378386",
+      "category": "other_unique_id",
+      "start": 220,
+      "end": 230
+    },
+    {
+      "text": "SN-GJ107691",
+      "category": "device_id",
+      "start": 543,
+      "end": 554
+    },
+    {
+      "text": "203.0.113.59",
+      "category": "ip_address",
+      "start": 603,
+      "end": 615
+    },
+    {
+      "text": "CLD-87331",
+      "category": "license_number",
+      "start": 638,
+      "end": 647
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Specimen",
+      "start": 101,
+      "end": 109
+    },
+    {
+      "text": "Specimen",
+      "start": 505,
+      "end": 513
+    }
+  ]
+}

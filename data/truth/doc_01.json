@@ -1,0 +1,188 @@
+{
+  "doc_id": "doc_01",
+  "type": "discharge_summary",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Calloway, Gloria",
+      "category": "name",
+      "start": 55,
+      "end": 71
+    },
+    {
+      "text": "4321045",
+      "category": "mrn",
+      "start": 84,
+      "end": 91
+    },
+    {
+      "text": "06-12-58",
+      "category": "date",
+      "start": 97,
+      "end": 105
+    },
+    {
+      "text": "90",
+      "category": "age_over_89",
+      "start": 118,
+      "end": 120
+    },
+    {
+      "text": "9230 Harborview Terrace",
+      "category": "geographic",
+      "start": 139,
+      "end": 162
+    },
+    {
+      "text": "Riverton",
+      "category": "geographic",
+      "start": 164,
+      "end": 172
+    },
+    {
+      "text": "Bracken County",
+      "category": "geographic",
+      "start": 174,
+      "end": 188
+    },
+    {
+      "text": "05443",
+      "category": "geographic",
+      "start": 193,
+      "end": 198
+    },
+    {
+      "text": "+1 470 555 0190",
+      "category": "telephone",
+      "start": 206,
+      "end": 221
+    },
+    {
+      "text": "CTF373007182",
+      "category": "health_plan_id",
+      "start": 242,
+      "end": 254
+    },
+    {
+      "text": "06-01-90",
+      "category": "date",
+      "start": 266,
+      "end": 274
+    },
+    {
+      "text": "March 19",
+      "category": "date",
+      "start": 290,
+      "end": 298
+    },
+    {
+      "text": "Dr. Constance Pope",
+      "category": "name",
+      "start": 310,
+      "end": 328
+    },
+    {
+      "text": "Gloria",
+      "category": "name",
+      "start": 378,
+      "end": 384
+    },
+    {
+      "text": "90",
+      "category": "age_over_89",
+      "start": 390,
+      "end": 392
+    },
+    {
+      "text": "Gloria",
+      "category": "name",
+      "start": 789,
+      "end": 795
+    },
+    {
+      "text": "Dr. Pope",
+      "category": "name",
+      "start": 921,
+      "end": 929
+    },
+    {
+      "text": "March 27",
+      "category": "date",
+      "start": 943,
+      "end": 951
+    },
+    {
+      "text": "https://example.org/~moreau",
+      "category": "url",
+      "start": 974,
+      "end": 1001
+    },
+    {
+      "text": "8305550103",
+      "category": "telephone",
+      "start": 1019,
+      "end": 1029
+    },
+    {
+      "text": "5305550124",
+      "category": "fax",
+      "start": 1048,
+      "end": 1058
+    },
+    {
+      "text": "Constance Pope, MD",
+      "category": "name",
+      "start": 1072,
+      "end": 1090
+    },
+    {
+      "text": "July 12, 1965",
+      "category": "date",
+      "start": 1094,
+      "end": 1107
+    },
+    {
+      "text": "192.0.2.200",
+      "category": "ip_address",
+      "start": 1138,
+      "end": 1149
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Paget's disease",
+      "start": 420,
+      "end": 435
+    },
+    {
+      "text": "atorvastatin",
+      "start": 531,
+      "end": 543
+    },
+    {
+      "text": "apixaban",
+      "start": 548,
+      "end": 556
+    },
+    {
+      "text": "Braden Scale",
+      "start": 686,
+      "end": 698
+    },
+    {
+      "text": "echo",
+      "start": 746,
+      "end": 750
+    },
+    {
+      "text": "lisinopril",
+      "start": 863,
+      "end": 873
+    },
+    {
+      "text": "metoprolol",
+      "start": 887,
+      "end": 897
+    }
+  ]
+}

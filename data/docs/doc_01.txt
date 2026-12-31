@@ -1,0 +1,20 @@
+RIVERBEND GENERAL HOSPITAL
+DISCHARGE SUMMARY
+
+Patient: Calloway, Gloria        MRN: 4321045
+DOB: 06-12-58        Age: 90   Sex: F
+Address: 9230 Harborview Terrace, Riverton, Bracken County, OH 05443
+Phone: +1 470 555 0190     Health plan ID: CTF373007182
+Admission: 06-01-90     Discharge: March 19
+Attending: Dr. Constance Pope
+
+CHIEF COMPLAINT: Worsening confusion.
+
+HISTORY: Gloria is a 90-year-old with a history of Paget's disease, hypertension and type 2 diabetes, admitted after 4 days of symptoms. Home medications include atorvastatin and apixaban. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. Braden Scale documented on day 1. Cardiology was consulted; echo showed EF 38%. Condition improved and Gloria was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: lisinopril 40 mg daily; metoprolol daily.
+
+FOLLOW-UP: See Dr. Pope in clinic on March 27. Records available at https://example.org/~moreau. Questions: call 8305550103 or fax records to 5305550124.
+Dictated by Constance Pope, MD on July 12, 1965. Transcribed from workstation 192.0.2.200.

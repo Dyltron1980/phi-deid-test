@@ -1,0 +1,74 @@
+{
+  "doc_id": "doc_41",
+  "type": "ocr_messy",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Leonard Castellan",
+      "category": "name",
+      "start": 57,
+      "end": 74
+    },
+    {
+      "text": "4709 Birchwood Drive",
+      "category": "geographic",
+      "start": 85,
+      "end": 105
+    },
+    {
+      "text": "Kingsport",
+      "category": "geographic",
+      "start": 108,
+      "end": 117
+    },
+    {
+      "text": "19365",
+      "category": "geographic",
+      "start": 120,
+      "end": 125
+    },
+    {
+      "text": "Jun 7, 2001",
+      "category": "date",
+      "start": 144,
+      "end": 155
+    },
+    {
+      "text": "140 ZMV",
+      "category": "vehicle_id",
+      "start": 174,
+      "end": 181
+    },
+    {
+      "text": "face_photo_771.png",
+      "category": "photo_reference",
+      "start": 219,
+      "end": 237
+    },
+    {
+      "text": "891191835",
+      "category": "account_number",
+      "start": 252,
+      "end": 261
+    },
+    {
+      "text": "198.51.100.166",
+      "category": "ip_address",
+      "start": 285,
+      "end": 299
+    },
+    {
+      "text": "Darnell Drummond",
+      "category": "name",
+      "start": 312,
+      "end": 328
+    },
+    {
+      "text": "6545550147",
+      "category": "telephone",
+      "start": 336,
+      "end": 346
+    }
+  ],
+  "negatives_not_phi": []
+}

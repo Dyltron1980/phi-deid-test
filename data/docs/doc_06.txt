@@ -1,0 +1,21 @@
+RIVERBEND GENERAL HOSPITAL
+DISCHARGE SUMMARY
+
+Patient: Banks, Frank        MRN: T53225994
+DOB: the 16th of March        Age: 81   Sex: M
+Address: 1600 Birchwood Drive, Cedar Falls, Harlow County, OH 21312
+Phone: 622.555.0195     Health plan ID: EAV404704964
+Admission: the 3rd of May     Discharge: 08/08/2020
+Attending: Dr. Linda Winter
+
+CHIEF COMPLAINT: Abdominal pain.
+
+HISTORY: Frank is a 81-year-old with a history of Tourette syndrome, hypertension and type 2 diabetes, admitted after 4 days of symptoms. Home medications include levothyroxine and albuterol. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. CHA2DS2-VASc score documented on day 1. Cardiology was consulted; echo showed EF 37%. Condition improved and Frank was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: prednisone 10 mg daily; gabapentin daily.
+
+FOLLOW-UP: See Dr. Winter in clinic on June 4. Records available at https://portal.example.org/patients/878392. Questions: call (542) 555-0168 or fax records to 639.555.0184.
+Dictated by Linda Winter, MD on 1931-10-19. Transcribed from workstation 203.0.113.47.
+Emergency contact: Sylvia Hollingsworth (805-555-0136). Patient's car in garage B, plate 765 SXP.

@@ -1,0 +1,82 @@
+{
+  "doc_id": "doc_10",
+  "type": "progress_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "1981-04-07",
+      "category": "date",
+      "start": 31,
+      "end": 41
+    },
+    {
+      "text": "Cliff Green",
+      "category": "name",
+      "start": 65,
+      "end": 76
+    },
+    {
+      "text": "157-0835",
+      "category": "mrn",
+      "start": 83,
+      "end": 91
+    },
+    {
+      "text": "8/21/1951",
+      "category": "date",
+      "start": 98,
+      "end": 107
+    },
+    {
+      "text": "Cliff",
+      "category": "name",
+      "start": 112,
+      "end": 117
+    },
+    {
+      "text": "August 8",
+      "category": "date",
+      "start": 415,
+      "end": 423
+    },
+    {
+      "text": "https://portal.example.org/patients/154100",
+      "category": "url",
+      "start": 466,
+      "end": 508
+    },
+    {
+      "text": "Riverton",
+      "category": "geographic",
+      "start": 583,
+      "end": 591
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Denies",
+      "start": 167,
+      "end": 173
+    },
+    {
+      "text": "omeprazole",
+      "start": 233,
+      "end": 243
+    },
+    {
+      "text": "Will",
+      "start": 303,
+      "end": 307
+    },
+    {
+      "text": "Wilson's disease",
+      "start": 325,
+      "end": 341
+    },
+    {
+      "text": "carpenter",
+      "start": 534,
+      "end": 543
+    }
+  ]
+}

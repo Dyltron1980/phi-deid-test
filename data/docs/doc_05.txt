@@ -1,0 +1,20 @@
+RIVERBEND GENERAL HOSPITAL
+DISCHARGE SUMMARY
+
+Patient: Gundersen, Leonard        MRN: F41133050
+DOB: 4 Jan 1934        Age: 92   Sex: M
+Address: 9025 Cranberry Hill Road, Fairhaven, Dunmore County, NY 04587-8001
+Phone: 729.555.0102     Health plan ID: CFD104993860
+Admission: February 10, 1948     Discharge: 12/17/2001
+Attending: Dr. Gloria Delgado
+
+CHIEF COMPLAINT: Abdominal pain.
+
+HISTORY: Leonard is a 92-year-old with a history of Huntington's disease, hypertension and type 2 diabetes, admitted after 5 days of symptoms. Home medications include gabapentin and metoprolol. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. Mini-Mental State Examination documented on day 1. Cardiology was consulted; echo showed EF 37%. Condition improved and Leonard was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: sertraline 10 mg daily; albuterol daily.
+
+FOLLOW-UP: See Dr. Delgado in clinic on April 16. Records available at https://example.org/~fontaine. Questions: call +1 398 555 0117 or fax records to 9105550179.
+Dictated by Gloria Delgado, MD on the 10th of October. Transcribed from workstation 203.0.113.213.

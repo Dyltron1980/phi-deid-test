@@ -1,0 +1,20 @@
+NORTHGATE COMMUNITY HOSPITAL
+DISCHARGE SUMMARY
+
+Patient: Hollingsworth, Constance        MRN: 790-8107
+DOB: Sep 28, 1977        Age: 91   Sex: M
+Address: 2379 Foxglove Way, Glenwood, Tillamook County, NY 37377
+Phone: 9815550178     Health plan ID: PVY513477288
+Admission: the 1st of May     Discharge: May 20, 2012
+Attending: Dr. Victor Pope
+
+CHIEF COMPLAINT: Abdominal pain.
+
+HISTORY: Constance is a 91-year-old with a history of Hodgkin lymphoma, hypertension and type 2 diabetes, admitted after 2 days of symptoms. Home medications include levothyroxine and metformin. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. Parkinson's Disease Rating Scale documented on day 1. Cardiology was consulted; echo showed EF 42%. Condition improved and Constance was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: apixaban 25 mg daily; gabapentin daily.
+
+FOLLOW-UP: See Dr. Pope in clinic on December 16. Records available at https://example.org/~nakamura. Questions: call 322-555-0111 or fax records to +1 632 555 0101.
+Dictated by Victor Pope, MD on September 12. Transcribed from workstation 203.0.113.160.

@@ -1,0 +1,114 @@
+{
+  "doc_id": "doc_17",
+  "type": "referral_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "April 19, 1964",
+      "category": "date",
+      "start": 61,
+      "end": 75
+    },
+    {
+      "text": "Dr. Darnell Brennan",
+      "category": "name",
+      "start": 77,
+      "end": 96
+    },
+    {
+      "text": "Harold Winter",
+      "category": "name",
+      "start": 130,
+      "end": 143
+    },
+    {
+      "text": "01-03-76",
+      "category": "date",
+      "start": 149,
+      "end": 157
+    },
+    {
+      "text": "996-3146",
+      "category": "mrn",
+      "start": 163,
+      "end": 171
+    },
+    {
+      "text": "Dr. Brennan",
+      "category": "name",
+      "start": 178,
+      "end": 189
+    },
+    {
+      "text": "Harold Winter",
+      "category": "name",
+      "start": 213,
+      "end": 226
+    },
+    {
+      "text": "Harold",
+      "category": "name",
+      "start": 385,
+      "end": 391
+    },
+    {
+      "text": "737-555-0176",
+      "category": "telephone",
+      "start": 410,
+      "end": 422
+    },
+    {
+      "text": "hwinter@example.org",
+      "category": "email",
+      "start": 426,
+      "end": 445
+    },
+    {
+      "text": "+1 446 555 0134",
+      "category": "fax",
+      "start": 492,
+      "end": 507
+    },
+    {
+      "text": "Harold Frost, MD",
+      "category": "name",
+      "start": 521,
+      "end": 537
+    },
+    {
+      "text": "MD025671",
+      "category": "license_number",
+      "start": 550,
+      "end": 558
+    },
+    {
+      "text": "1077179296",
+      "category": "other_unique_id",
+      "start": 563,
+      "end": 573
+    },
+    {
+      "text": "April Rich",
+      "category": "name",
+      "start": 578,
+      "end": 588
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Barrett's esophagus",
+      "start": 285,
+      "end": 304
+    },
+    {
+      "text": "albuterol",
+      "start": 361,
+      "end": 370
+    },
+    {
+      "text": "prednisone",
+      "start": 372,
+      "end": 382
+    }
+  ]
+}

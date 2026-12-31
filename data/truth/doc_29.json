@@ -1,0 +1,110 @@
+{
+  "doc_id": "doc_29",
+  "type": "insurance_claim_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "September 14, 2013",
+      "category": "date",
+      "start": 38,
+      "end": 56
+    },
+    {
+      "text": "Hazel Bishop",
+      "category": "name",
+      "start": 58,
+      "end": 70
+    },
+    {
+      "text": "2723 Birchwood Drive",
+      "category": "geographic",
+      "start": 71,
+      "end": 91
+    },
+    {
+      "text": "Millbrook",
+      "category": "geographic",
+      "start": 92,
+      "end": 101
+    },
+    {
+      "text": "22893-2407",
+      "category": "geographic",
+      "start": 106,
+      "end": 116
+    },
+    {
+      "text": "X7180790999",
+      "category": "health_plan_id",
+      "start": 129,
+      "end": 140
+    },
+    {
+      "text": "GRP-555684",
+      "category": "health_plan_id",
+      "start": 155,
+      "end": 165
+    },
+    {
+      "text": "CLM729621601",
+      "category": "account_number",
+      "start": 180,
+      "end": 192
+    },
+    {
+      "text": "7.19.69",
+      "category": "date",
+      "start": 210,
+      "end": 217
+    },
+    {
+      "text": "Hazel",
+      "category": "name",
+      "start": 224,
+      "end": 229
+    },
+    {
+      "text": "AMB-555",
+      "category": "vehicle_id",
+      "start": 372,
+      "end": 379
+    },
+    {
+      "text": "VJE53AMTU43D9KHSY",
+      "category": "vehicle_id",
+      "start": 385,
+      "end": 402
+    },
+    {
+      "text": "2815550144",
+      "category": "telephone",
+      "start": 484,
+      "end": 494
+    },
+    {
+      "text": "(510) 555-0156",
+      "category": "fax",
+      "start": 513,
+      "end": 527
+    },
+    {
+      "text": "http://mychart.example.net/share/ftewtu",
+      "category": "url",
+      "start": 538,
+      "end": 577
+    },
+    {
+      "text": "claims11@example.com",
+      "category": "email",
+      "start": 598,
+      "end": 618
+    },
+    {
+      "text": "Walter Rivers",
+      "category": "name",
+      "start": 632,
+      "end": 645
+    }
+  ],
+  "negatives_not_phi": []
+}

@@ -1,0 +1,108 @@
+{
+  "doc_id": "doc_15",
+  "type": "referral_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "February 10, 1954",
+      "category": "date",
+      "start": 55,
+      "end": 72
+    },
+    {
+      "text": "Dr. Samuel Ibarra",
+      "category": "name",
+      "start": 74,
+      "end": 91
+    },
+    {
+      "text": "Darnell Young",
+      "category": "name",
+      "start": 125,
+      "end": 138
+    },
+    {
+      "text": "1978-06-05",
+      "category": "date",
+      "start": 144,
+      "end": 154
+    },
+    {
+      "text": "A28055761",
+      "category": "mrn",
+      "start": 160,
+      "end": 169
+    },
+    {
+      "text": "Dr. Ibarra",
+      "category": "name",
+      "start": 176,
+      "end": 186
+    },
+    {
+      "text": "Darnell Young",
+      "category": "name",
+      "start": 210,
+      "end": 223
+    },
+    {
+      "text": "Darnell",
+      "category": "name",
+      "start": 379,
+      "end": 386
+    },
+    {
+      "text": "+1 916 555 0148",
+      "category": "telephone",
+      "start": 405,
+      "end": 420
+    },
+    {
+      "text": "dyoung@example.net",
+      "category": "email",
+      "start": 424,
+      "end": 442
+    },
+    {
+      "text": "(796) 555-0174",
+      "category": "fax",
+      "start": 489,
+      "end": 503
+    },
+    {
+      "text": "Marcus Mason, MD",
+      "category": "name",
+      "start": 517,
+      "end": 533
+    },
+    {
+      "text": "OH533139",
+      "category": "license_number",
+      "start": 546,
+      "end": 554
+    },
+    {
+      "text": "1811377415",
+      "category": "other_unique_id",
+      "start": 559,
+      "end": 569
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Graves' disease",
+      "start": 282,
+      "end": 297
+    },
+    {
+      "text": "gabapentin",
+      "start": 354,
+      "end": 364
+    },
+    {
+      "text": "sertraline",
+      "start": 366,
+      "end": 376
+    }
+  ]
+}

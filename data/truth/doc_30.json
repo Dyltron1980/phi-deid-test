@@ -1,0 +1,104 @@
+{
+  "doc_id": "doc_30",
+  "type": "insurance_claim_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "April 23, 1967",
+      "category": "date",
+      "start": 38,
+      "end": 52
+    },
+    {
+      "text": "Samuel Ashworth",
+      "category": "name",
+      "start": 54,
+      "end": 69
+    },
+    {
+      "text": "6775 Wexford Avenue",
+      "category": "geographic",
+      "start": 70,
+      "end": 89
+    },
+    {
+      "text": "Glenwood",
+      "category": "geographic",
+      "start": 90,
+      "end": 98
+    },
+    {
+      "text": "48116",
+      "category": "geographic",
+      "start": 103,
+      "end": 108
+    },
+    {
+      "text": "B7064864110",
+      "category": "health_plan_id",
+      "start": 121,
+      "end": 132
+    },
+    {
+      "text": "GRP-012084",
+      "category": "health_plan_id",
+      "start": 147,
+      "end": 157
+    },
+    {
+      "text": "CLM501293732",
+      "category": "account_number",
+      "start": 172,
+      "end": 184
+    },
+    {
+      "text": "1937-04-05",
+      "category": "date",
+      "start": 202,
+      "end": 212
+    },
+    {
+      "text": "Samuel",
+      "category": "name",
+      "start": 219,
+      "end": 225
+    },
+    {
+      "text": "988880011",
+      "category": "ssn",
+      "start": 401,
+      "end": 410
+    },
+    {
+      "text": "(343) 555-0144",
+      "category": "telephone",
+      "start": 485,
+      "end": 499
+    },
+    {
+      "text": "(956) 555-0174",
+      "category": "fax",
+      "start": 518,
+      "end": 532
+    },
+    {
+      "text": "https://portal.example.org/patients/369661",
+      "category": "url",
+      "start": 543,
+      "end": 585
+    },
+    {
+      "text": "claims10@example.com",
+      "category": "email",
+      "start": 606,
+      "end": 626
+    },
+    {
+      "text": "Dolores Delgado",
+      "category": "name",
+      "start": 640,
+      "end": 655
+    }
+  ],
+  "negatives_not_phi": []
+}

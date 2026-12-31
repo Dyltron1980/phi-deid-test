@@ -1,0 +1,44 @@
+{
+  "doc_id": "doc_39",
+  "type": "ocr_messy",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "WOODS LINDA",
+      "category": "name",
+      "start": 53,
+      "end": 64
+    },
+    {
+      "text": "1220974",
+      "category": "mrn",
+      "start": 74,
+      "end": 81
+    },
+    {
+      "text": "05-05-90",
+      "category": "date",
+      "start": 92,
+      "end": 100
+    },
+    {
+      "text": "10-27-76",
+      "category": "date",
+      "start": 109,
+      "end": 117
+    },
+    {
+      "text": "BLZ0654240",
+      "category": "device_id",
+      "start": 177,
+      "end": 187
+    },
+    {
+      "text": "full-face photo IMG_7949.jpg",
+      "category": "photo_reference",
+      "start": 218,
+      "end": 246
+    }
+  ],
+  "negatives_not_phi": []
+}

@@ -1,0 +1,103 @@
+{
+  "doc_id": "doc_25",
+  "type": "lab_report",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "LINDQVIST, EUGENE",
+      "category": "name",
+      "start": 61,
+      "end": 78
+    },
+    {
+      "text": "7445360",
+      "category": "mrn",
+      "start": 97,
+      "end": 104
+    },
+    {
+      "text": "7.11.95",
+      "category": "date",
+      "start": 125,
+      "end": 132
+    },
+    {
+      "text": "22 Feb 1996",
+      "category": "date",
+      "start": 148,
+      "end": 159
+    },
+    {
+      "text": "Constance Carpenter, MD",
+      "category": "name",
+      "start": 179,
+      "end": 202
+    },
+    {
+      "text": "BH96434094",
+      "category": "other_unique_id",
+      "start": 216,
+      "end": 226
+    },
+    {
+      "text": "SN-ET190322",
+      "category": "device_id",
+      "start": 539,
+      "end": 550
+    },
+    {
+      "text": "203.0.113.61",
+      "category": "ip_address",
+      "start": 599,
+      "end": 611
+    },
+    {
+      "text": "CLD-07367",
+      "category": "license_number",
+      "start": 634,
+      "end": 643
+    },
+    {
+      "text": "4871 Cranberry Hill Road",
+      "category": "geographic",
+      "start": 664,
+      "end": 688
+    },
+    {
+      "text": "Glenwood",
+      "category": "geographic",
+      "start": 690,
+      "end": 698
+    },
+    {
+      "text": "18084",
+      "category": "geographic",
+      "start": 699,
+      "end": 704
+    },
+    {
+      "text": "www.example.com/records/da5404",
+      "category": "url",
+      "start": 753,
+      "end": 783
+    },
+    {
+      "text": "selfie_front_798.heic",
+      "category": "photo_reference",
+      "start": 796,
+      "end": 817
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Specimen",
+      "start": 105,
+      "end": 113
+    },
+    {
+      "text": "Specimen",
+      "start": 501,
+      "end": 509
+    }
+  ]
+}

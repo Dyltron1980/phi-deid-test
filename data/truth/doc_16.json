@@ -1,0 +1,114 @@
+{
+  "doc_id": "doc_16",
+  "type": "referral_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "January 15, 1986",
+      "category": "date",
+      "start": 57,
+      "end": 73
+    },
+    {
+      "text": "Dr. Sylvia Whitfield",
+      "category": "name",
+      "start": 75,
+      "end": 95
+    },
+    {
+      "text": "Rose Price",
+      "category": "name",
+      "start": 127,
+      "end": 137
+    },
+    {
+      "text": "February 16, 1985",
+      "category": "date",
+      "start": 143,
+      "end": 160
+    },
+    {
+      "text": "943-8869",
+      "category": "mrn",
+      "start": 166,
+      "end": 174
+    },
+    {
+      "text": "Dr. Whitfield",
+      "category": "name",
+      "start": 181,
+      "end": 194
+    },
+    {
+      "text": "Rose Price",
+      "category": "name",
+      "start": 218,
+      "end": 228
+    },
+    {
+      "text": "Rose",
+      "category": "name",
+      "start": 389,
+      "end": 393
+    },
+    {
+      "text": "841-555-0149",
+      "category": "telephone",
+      "start": 412,
+      "end": 424
+    },
+    {
+      "text": "rose_price92@example.com",
+      "category": "email",
+      "start": 428,
+      "end": 452
+    },
+    {
+      "text": "(468) 555-0146",
+      "category": "fax",
+      "start": 499,
+      "end": 513
+    },
+    {
+      "text": "Ingrid Woods, MD",
+      "category": "name",
+      "start": 527,
+      "end": 543
+    },
+    {
+      "text": "OH899381",
+      "category": "license_number",
+      "start": 556,
+      "end": 564
+    },
+    {
+      "text": "1536516803",
+      "category": "other_unique_id",
+      "start": 569,
+      "end": 579
+    },
+    {
+      "text": "971 84 6326",
+      "category": "ssn",
+      "start": 595,
+      "end": 606
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Hodgkin lymphoma",
+      "start": 287,
+      "end": 303
+    },
+    {
+      "text": "warfarin",
+      "start": 360,
+      "end": 368
+    },
+    {
+      "text": "insulin glargine",
+      "start": 370,
+      "end": 386
+    }
+  ]
+}

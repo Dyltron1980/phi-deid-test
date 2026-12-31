@@ -1,0 +1,16 @@
+Saint Brigid Medical Center - LABORATORY REPORT
+Patient Name: DELGADO, PRIYA
+Medical Record #: B71485060
+Specimen collected: 07-14-72 9:42
+Reported: Sep 17, 1979
+Ordering provider: Joy Hunter, MD
+Accession #: LL90961119
+
+Test                  Result      Units      Reference
+Glucose               82          mg/dL      70-99
+Creatinine            0.9         mg/dL      0.6-1.3
+Hemoglobin A1c        8.9         %          <5.7
+TSH                   2.0         mIU/L      0.4-4.5
+
+Comments: Specimen slightly hemolyzed. Analyzer SN-LC853171. Results released to patient portal; login from 203.0.113.245.
+Lab director license CLD-36831.

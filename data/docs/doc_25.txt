@@ -1,0 +1,18 @@
+Riverbend General Hospital - LABORATORY REPORT
+Patient Name: LINDQVIST, EUGENE
+Medical Record #: 7445360
+Specimen collected: 7.11.95 9:42
+Reported: 22 Feb 1996
+Ordering provider: Constance Carpenter, MD
+Accession #: BH96434094
+
+Test                  Result      Units      Reference
+Glucose               121         mg/dL      70-99
+Creatinine            0.7         mg/dL      0.6-1.3
+Hemoglobin A1c        9.6         %          <5.7
+TSH                   2.5         mIU/L      0.4-4.5
+
+Comments: Specimen slightly hemolyzed. Analyzer SN-ET190322. Results released to patient portal; login from 203.0.113.61.
+Lab director license CLD-07367.
+Copy to patient at 4871 Cranberry Hill Road, Glenwood 18084.
+Patient uploaded a selfie (full-face photo) to www.example.com/records/da5404; image file selfie_front_798.heic.

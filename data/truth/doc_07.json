@@ -1,0 +1,188 @@
+{
+  "doc_id": "doc_07",
+  "type": "discharge_summary",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Ellison, Priya",
+      "category": "name",
+      "start": 56,
+      "end": 70
+    },
+    {
+      "text": "L93741008",
+      "category": "mrn",
+      "start": 83,
+      "end": 92
+    },
+    {
+      "text": "Mar 18, 1972",
+      "category": "date",
+      "start": 98,
+      "end": 110
+    },
+    {
+      "text": "96",
+      "category": "age_over_89",
+      "start": 123,
+      "end": 125
+    },
+    {
+      "text": "6009 Birchwood Drive",
+      "category": "geographic",
+      "start": 144,
+      "end": 164
+    },
+    {
+      "text": "Ashland",
+      "category": "geographic",
+      "start": 166,
+      "end": 173
+    },
+    {
+      "text": "Wexford County",
+      "category": "geographic",
+      "start": 175,
+      "end": 189
+    },
+    {
+      "text": "22772",
+      "category": "geographic",
+      "start": 194,
+      "end": 199
+    },
+    {
+      "text": "+1 362 555 0127",
+      "category": "telephone",
+      "start": 207,
+      "end": 222
+    },
+    {
+      "text": "ZLT730432726",
+      "category": "health_plan_id",
+      "start": 243,
+      "end": 255
+    },
+    {
+      "text": "2011-11-01",
+      "category": "date",
+      "start": 267,
+      "end": 277
+    },
+    {
+      "text": "January 5",
+      "category": "date",
+      "start": 293,
+      "end": 302
+    },
+    {
+      "text": "Dr. Grace Bishop",
+      "category": "name",
+      "start": 314,
+      "end": 330
+    },
+    {
+      "text": "Priya",
+      "category": "name",
+      "start": 380,
+      "end": 385
+    },
+    {
+      "text": "96",
+      "category": "age_over_89",
+      "start": 391,
+      "end": 393
+    },
+    {
+      "text": "Priya",
+      "category": "name",
+      "start": 791,
+      "end": 796
+    },
+    {
+      "text": "Dr. Bishop",
+      "category": "name",
+      "start": 920,
+      "end": 930
+    },
+    {
+      "text": "February 6",
+      "category": "date",
+      "start": 944,
+      "end": 954
+    },
+    {
+      "text": "https://example.org/~lindqvist",
+      "category": "url",
+      "start": 977,
+      "end": 1007
+    },
+    {
+      "text": "(077) 555-0178",
+      "category": "telephone",
+      "start": 1025,
+      "end": 1039
+    },
+    {
+      "text": "118-555-0112",
+      "category": "fax",
+      "start": 1058,
+      "end": 1070
+    },
+    {
+      "text": "Grace Bishop, MD",
+      "category": "name",
+      "start": 1084,
+      "end": 1100
+    },
+    {
+      "text": "December 9",
+      "category": "date",
+      "start": 1104,
+      "end": 1114
+    },
+    {
+      "text": "192.0.2.76",
+      "category": "ip_address",
+      "start": 1145,
+      "end": 1155
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Alzheimer's disease",
+      "start": 421,
+      "end": 440
+    },
+    {
+      "text": "albuterol",
+      "start": 536,
+      "end": 545
+    },
+    {
+      "text": "albuterol",
+      "start": 550,
+      "end": 559
+    },
+    {
+      "text": "Apgar score",
+      "start": 689,
+      "end": 700
+    },
+    {
+      "text": "echo",
+      "start": 748,
+      "end": 752
+    },
+    {
+      "text": "albuterol",
+      "start": 864,
+      "end": 873
+    },
+    {
+      "text": "albuterol",
+      "start": 887,
+      "end": 896
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "doc_id": "doc_05",
+  "type": "discharge_summary",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Gundersen, Leonard",
+      "category": "name",
+      "start": 55,
+      "end": 73
+    },
+    {
+      "text": "F41133050",
+      "category": "mrn",
+      "start": 86,
+      "end": 95
+    },
+    {
+      "text": "4 Jan 1934",
+      "category": "date",
+      "start": 101,
+      "end": 111
+    },
+    {
+      "text": "92",
+      "category": "age_over_89",
+      "start": 124,
+      "end": 126
+    },
+    {
+      "text": "9025 Cranberry Hill Road",
+      "category": "geographic",
+      "start": 145,
+      "end": 169
+    },
+    {
+      "text": "Fairhaven",
+      "category": "geographic",
+      "start": 171,
+      "end": 180
+    },
+    {
+      "text": "Dunmore County",
+      "category": "geographic",
+      "start": 182,
+      "end": 196
+    },
+    {
+      "text": "04587-8001",
+      "category": "geographic",
+      "start": 201,
+      "end": 211
+    },
+    {
+      "text": "729.555.0102",
+      "category": "telephone",
+      "start": 219,
+      "end": 231
+    },
+    {
+      "text": "CFD104993860",
+      "category": "health_plan_id",
+      "start": 252,
+      "end": 264
+    },
+    {
+      "text": "February 10, 1948",
+      "category": "date",
+      "start": 276,
+      "end": 293
+    },
+    {
+      "text": "12/17/2001",
+      "category": "date",
+      "start": 309,
+      "end": 319
+    },
+    {
+      "text": "Dr. Gloria Delgado",
+      "category": "name",
+      "start": 331,
+      "end": 349
+    },
+    {
+      "text": "Leonard",
+      "category": "name",
+      "start": 394,
+      "end": 401
+    },
+    {
+      "text": "92",
+      "category": "age_over_89",
+      "start": 407,
+      "end": 409
+    },
+    {
+      "text": "Leonard",
+      "category": "name",
+      "start": 828,
+      "end": 835
+    },
+    {
+      "text": "Dr. Delgado",
+      "category": "name",
+      "start": 960,
+      "end": 971
+    },
+    {
+      "text": "April 16",
+      "category": "date",
+      "start": 985,
+      "end": 993
+    },
+    {
+      "text": "https://example.org/~fontaine",
+      "category": "url",
+      "start": 1016,
+      "end": 1045
+    },
+    {
+      "text": "+1 398 555 0117",
+      "category": "telephone",
+      "start": 1063,
+      "end": 1078
+    },
+    {
+      "text": "9105550179",
+      "category": "fax",
+      "start": 1097,
+      "end": 1107
+    },
+    {
+      "text": "Gloria Delgado, MD",
+      "category": "name",
+      "start": 1121,
+      "end": 1139
+    },
+    {
+      "text": "the 10th of October",
+      "category": "date",
+      "start": 1143,
+      "end": 1162
+    },
+    {
+      "text": "203.0.113.213",
+      "category": "ip_address",
+      "start": 1193,
+      "end": 1206
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Huntington's disease",
+      "start": 437,
+      "end": 457
+    },
+    {
+      "text": "gabapentin",
+      "start": 553,
+      "end": 563
+    },
+    {
+      "text": "metoprolol",
+      "start": 568,
+      "end": 578
+    },
+    {
+      "text": "Mini-Mental State Examination",
+      "start": 708,
+      "end": 737
+    },
+    {
+      "text": "echo",
+      "start": 785,
+      "end": 789
+    },
+    {
+      "text": "sertraline",
+      "start": 903,
+      "end": 913
+    },
+    {
+      "text": "albuterol",
+      "start": 927,
+      "end": 936
+    }
+  ]
+}

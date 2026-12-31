@@ -1,0 +1,20 @@
+SAINT BRIGID MEDICAL CENTER
+DISCHARGE SUMMARY
+
+Patient: Ellison, Priya        MRN: L93741008
+DOB: Mar 18, 1972        Age: 96   Sex: M
+Address: 6009 Birchwood Drive, Ashland, Wexford County, WI 22772
+Phone: +1 362 555 0127     Health plan ID: ZLT730432726
+Admission: 2011-11-01     Discharge: January 5
+Attending: Dr. Grace Bishop
+
+CHIEF COMPLAINT: Worsening confusion.
+
+HISTORY: Priya is a 96-year-old with a history of Alzheimer's disease, hypertension and type 2 diabetes, admitted after 5 days of symptoms. Home medications include albuterol and albuterol. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. Apgar score documented on day 1. Cardiology was consulted; echo showed EF 49%. Condition improved and Priya was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: albuterol 40 mg daily; albuterol daily.
+
+FOLLOW-UP: See Dr. Bishop in clinic on February 6. Records available at https://example.org/~lindqvist. Questions: call (077) 555-0178 or fax records to 118-555-0112.
+Dictated by Grace Bishop, MD on December 9. Transcribed from workstation 192.0.2.76.

@@ -1,0 +1,9 @@
+PROGRESS NOTE
+Date of service: 1981-04-07   Time: 11:00
+Patient: Cliff Green   MRN 157-0835   DOB 8/21/1951
+
+S: Cliff reports continued fatigue over the past 6 weeks. Denies fever or chills. Symptoms are worse in the mornings. Takes omeprazole as prescribed.
+O: BP 134/81, HR 73, T 98.5 F. Lungs clear. Will recheck labs.
+A: Wilson's disease - stable. Hypertension - controlled.
+P: Continue current regimen. Return August 8. Patient asked to upload home readings to https://portal.example.org/patients/154100.
+Social history: retired carpenter; volunteers at the community garden in Riverton.

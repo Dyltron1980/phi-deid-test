@@ -1,0 +1,25 @@
+Bluehaven Health Plan
+Claims Department
+
+February 25, 1954
+
+Bob Black
+3272 Birchwood Drive
+Lakeside, NY 43632
+
+Member ID: C4111970965
+Group number: GRP-455999
+Claim number: CLM164720960
+Date of service: April 11
+
+Dear Bob,
+
+We received a claim for services on the date above. The claim was processed. Amount billed: $2358.93.
+Payment will be deposited to account number 41643326531 at your bank.
+Professional certificate CERT-GS08168; medical device implant serial IMP318555776; pacemaker remote monitor ID PM-GBJC2935.
+
+If you have questions, call member services at 6055550177, fax documents to 9055550157, or visit www.example.com/records/uw0666. You may also email claims09@example.com.
+
+Sincerely,
+Gloria Whitfield
+Claims Examiner

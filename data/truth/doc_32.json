@@ -1,0 +1,110 @@
+{
+  "doc_id": "doc_32",
+  "type": "insurance_claim_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "November 8, 2021",
+      "category": "date",
+      "start": 38,
+      "end": 54
+    },
+    {
+      "text": "Darnell Okafor",
+      "category": "name",
+      "start": 56,
+      "end": 70
+    },
+    {
+      "text": "7279 Wexford Avenue",
+      "category": "geographic",
+      "start": 71,
+      "end": 90
+    },
+    {
+      "text": "Riverton",
+      "category": "geographic",
+      "start": 91,
+      "end": 99
+    },
+    {
+      "text": "76453",
+      "category": "geographic",
+      "start": 104,
+      "end": 109
+    },
+    {
+      "text": "W7639347797",
+      "category": "health_plan_id",
+      "start": 122,
+      "end": 133
+    },
+    {
+      "text": "GRP-870165",
+      "category": "health_plan_id",
+      "start": 148,
+      "end": 158
+    },
+    {
+      "text": "CLM121071484",
+      "category": "account_number",
+      "start": 173,
+      "end": 185
+    },
+    {
+      "text": "Jul 15, 1948",
+      "category": "date",
+      "start": 203,
+      "end": 215
+    },
+    {
+      "text": "Darnell",
+      "category": "name",
+      "start": 222,
+      "end": 229
+    },
+    {
+      "text": "98",
+      "category": "age_over_89",
+      "start": 385,
+      "end": 387
+    },
+    {
+      "text": "916121625",
+      "category": "ssn",
+      "start": 448,
+      "end": 457
+    },
+    {
+      "text": "+1 258 555 0100",
+      "category": "telephone",
+      "start": 507,
+      "end": 522
+    },
+    {
+      "text": "(074) 555-0164",
+      "category": "fax",
+      "start": 541,
+      "end": 555
+    },
+    {
+      "text": "http://mychart.example.net/share/ruxald",
+      "category": "url",
+      "start": 566,
+      "end": 605
+    },
+    {
+      "text": "claims43@example.com",
+      "category": "email",
+      "start": 626,
+      "end": 646
+    },
+    {
+      "text": "Darnell Drummond",
+      "category": "name",
+      "start": 660,
+      "end": 676
+    }
+  ],
+  "negatives_not_phi": []
+}

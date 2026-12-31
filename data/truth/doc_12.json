@@ -1,0 +1,83 @@
+{
+  "doc_id": "doc_12",
+  "type": "progress_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "January 11, 1932",
+      "category": "date",
+      "start": 31,
+      "end": 47
+    },
+    {
+      "text": "Rose Hargrove",
+      "category": "name",
+      "start": 70,
+      "end": 83
+    },
+    {
+      "text": "8328703",
+      "category": "mrn",
+      "start": 90,
+      "end": 97
+    },
+    {
+      "text": "Apr 26, 2012",
+      "category": "date",
+      "start": 104,
+      "end": 116
+    },
+    {
+      "text": "Rose",
+      "category": "name",
+      "start": 121,
+      "end": 125
+    },
+    {
+      "text": "October 1",
+      "category": "date",
+      "start": 430,
+      "end": 439
+    },
+    {
+      "text": "http://mychart.example.net/share/bwxhds",
+      "category": "url",
+      "start": 482,
+      "end": 521
+    },
+    {
+      "text": "rose.hargrove@example.org",
+      "category": "email",
+      "start": 538,
+      "end": 563
+    },
+    {
+      "text": "Harold Castellan",
+      "category": "name",
+      "start": 590,
+      "end": 606
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Denies",
+      "start": 175,
+      "end": 181
+    },
+    {
+      "text": "metoprolol",
+      "start": 241,
+      "end": 251
+    },
+    {
+      "text": "Will",
+      "start": 311,
+      "end": 315
+    },
+    {
+      "text": "Hashimoto's thyroiditis",
+      "start": 333,
+      "end": 356
+    }
+  ]
+}

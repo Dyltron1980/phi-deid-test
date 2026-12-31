@@ -1,0 +1,79 @@
+{
+  "doc_id": "doc_34",
+  "type": "therapy_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Rafael Delgado",
+      "category": "name",
+      "start": 49,
+      "end": 63
+    },
+    {
+      "text": "11-20-81",
+      "category": "date",
+      "start": 73,
+      "end": 81
+    },
+    {
+      "text": "Rafael Ferreira, LCSW",
+      "category": "name",
+      "start": 96,
+      "end": 117
+    },
+    {
+      "text": "Rafael",
+      "category": "name",
+      "start": 119,
+      "end": 125
+    },
+    {
+      "text": "Mark",
+      "category": "name",
+      "start": 185,
+      "end": 189
+    },
+    {
+      "text": "Rafael",
+      "category": "name",
+      "start": 256,
+      "end": 262
+    },
+    {
+      "text": "Rose",
+      "category": "name",
+      "start": 421,
+      "end": 425
+    },
+    {
+      "text": "SYH-1857",
+      "category": "vehicle_id",
+      "start": 458,
+      "end": 466
+    },
+    {
+      "text": "June 3",
+      "category": "date",
+      "start": 542,
+      "end": 548
+    },
+    {
+      "text": "(913) 555-0149",
+      "category": "telephone",
+      "start": 559,
+      "end": 573
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "hope",
+      "start": 281,
+      "end": 285
+    },
+    {
+      "text": "rose",
+      "start": 363,
+      "end": 367
+    }
+  ]
+}

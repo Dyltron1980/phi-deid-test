@@ -1,0 +1,22 @@
+MERCY VALE MEDICAL CENTER
+DISCHARGE SUMMARY
+
+Patient: Park, Bill        MRN: 935-9766
+DOB: June 28        Age: 86   Sex: M
+Address: 5880 Cranberry Hill Road, Westbrook, Ashford County, PA 00373
+Phone: 886.555.0187     Health plan ID: ZVW668641858
+Admission: November 6     Discharge: 03/12/1936
+Attending: Dr. Eugene Young
+
+CHIEF COMPLAINT: Fall at home.
+
+HISTORY: Bill is a 86-year-old with a history of Bell's palsy, hypertension and type 2 diabetes, admitted after 2 days of symptoms. Home medications include apixaban and warfarin. The patient lives with a spouse in a single-story home.
+
+HOSPITAL COURSE: Treated with IV diuretics and monitored on telemetry. Mini-Mental State Examination documented on day 1. Cardiology was consulted; echo showed EF 45%. Condition improved and Bill was ambulating independently by discharge.
+
+DISCHARGE MEDICATIONS: warfarin 10 mg daily; metformin daily.
+
+FOLLOW-UP: See Dr. Young in clinic on June 27. Records available at http://mychart.example.net/share/jyztpz. Questions: call 396.555.0194 or fax records to 833.555.0100.
+Dictated by Eugene Young, MD on the 7th of November. Transcribed from workstation 198.51.100.17.
+Patient portal username: bill.park717
+Biometric: palm-vein template PVT-0971376 enrolled at registration.

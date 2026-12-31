@@ -1,0 +1,120 @@
+{
+  "doc_id": "doc_18",
+  "type": "referral_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "September 13, 2003",
+      "category": "date",
+      "start": 57,
+      "end": 75
+    },
+    {
+      "text": "Dr. Leonard Fontaine",
+      "category": "name",
+      "start": 77,
+      "end": 97
+    },
+    {
+      "text": "Walter Rivers",
+      "category": "name",
+      "start": 131,
+      "end": 144
+    },
+    {
+      "text": "7.17.74",
+      "category": "date",
+      "start": 150,
+      "end": 157
+    },
+    {
+      "text": "346-1331",
+      "category": "mrn",
+      "start": 163,
+      "end": 171
+    },
+    {
+      "text": "Dr. Fontaine",
+      "category": "name",
+      "start": 178,
+      "end": 190
+    },
+    {
+      "text": "Walter Rivers",
+      "category": "name",
+      "start": 214,
+      "end": 227
+    },
+    {
+      "text": "Walter",
+      "category": "name",
+      "start": 391,
+      "end": 397
+    },
+    {
+      "text": "625-555-0191",
+      "category": "telephone",
+      "start": 416,
+      "end": 428
+    },
+    {
+      "text": "wrivers@example.com",
+      "category": "email",
+      "start": 432,
+      "end": 451
+    },
+    {
+      "text": "426-555-0137",
+      "category": "fax",
+      "start": 498,
+      "end": 510
+    },
+    {
+      "text": "Constance Whitfield, MD",
+      "category": "name",
+      "start": 524,
+      "end": 547
+    },
+    {
+      "text": "OH056125",
+      "category": "license_number",
+      "start": 560,
+      "end": 568
+    },
+    {
+      "text": "1901876981",
+      "category": "other_unique_id",
+      "start": 573,
+      "end": 583
+    },
+    {
+      "text": "DC-9469987",
+      "category": "license_number",
+      "start": 609,
+      "end": 619
+    },
+    {
+      "text": "040-78-72183",
+      "category": "license_number",
+      "start": 651,
+      "end": 663
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Wilson's disease",
+      "start": 293,
+      "end": 309
+    },
+    {
+      "text": "gabapentin",
+      "start": 366,
+      "end": 376
+    },
+    {
+      "text": "amlodipine",
+      "start": 378,
+      "end": 388
+    }
+  ]
+}

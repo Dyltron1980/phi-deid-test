@@ -1,0 +1,85 @@
+{
+  "doc_id": "doc_23",
+  "type": "lab_report",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "HOLLINGSWORTH, PRIYA",
+      "category": "name",
+      "start": 60,
+      "end": 80
+    },
+    {
+      "text": "G36385227",
+      "category": "mrn",
+      "start": 99,
+      "end": 108
+    },
+    {
+      "text": "Nov 21, 2022",
+      "category": "date",
+      "start": 129,
+      "end": 141
+    },
+    {
+      "text": "Sep 1, 1933",
+      "category": "date",
+      "start": 157,
+      "end": 168
+    },
+    {
+      "text": "Margaret Winter, MD",
+      "category": "name",
+      "start": 188,
+      "end": 207
+    },
+    {
+      "text": "YE56217429",
+      "category": "other_unique_id",
+      "start": 221,
+      "end": 231
+    },
+    {
+      "text": "SN-BJ476399",
+      "category": "device_id",
+      "start": 544,
+      "end": 555
+    },
+    {
+      "text": "192.0.2.63",
+      "category": "ip_address",
+      "start": 604,
+      "end": 614
+    },
+    {
+      "text": "CLD-97638",
+      "category": "license_number",
+      "start": 637,
+      "end": 646
+    },
+    {
+      "text": "6.11.79",
+      "category": "date",
+      "start": 660,
+      "end": 667
+    },
+    {
+      "text": "97",
+      "category": "age_over_89",
+      "start": 673,
+      "end": 675
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Specimen",
+      "start": 109,
+      "end": 117
+    },
+    {
+      "text": "Specimen",
+      "start": 506,
+      "end": 514
+    }
+  ]
+}

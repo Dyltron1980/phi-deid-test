@@ -1,0 +1,108 @@
+{
+  "doc_id": "doc_19",
+  "type": "referral_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "September 8, 2022",
+      "category": "date",
+      "start": 62,
+      "end": 79
+    },
+    {
+      "text": "Dr. Marcus Hargrove",
+      "category": "name",
+      "start": 81,
+      "end": 100
+    },
+    {
+      "text": "Joy Brown",
+      "category": "name",
+      "start": 133,
+      "end": 142
+    },
+    {
+      "text": "November 28, 1983",
+      "category": "date",
+      "start": 148,
+      "end": 165
+    },
+    {
+      "text": "S60396511",
+      "category": "mrn",
+      "start": 171,
+      "end": 180
+    },
+    {
+      "text": "Dr. Hargrove",
+      "category": "name",
+      "start": 187,
+      "end": 199
+    },
+    {
+      "text": "Joy Brown",
+      "category": "name",
+      "start": 223,
+      "end": 232
+    },
+    {
+      "text": "Joy",
+      "category": "name",
+      "start": 394,
+      "end": 397
+    },
+    {
+      "text": "011.555.0108",
+      "category": "telephone",
+      "start": 416,
+      "end": 428
+    },
+    {
+      "text": "joy.brown@example.org",
+      "category": "email",
+      "start": 432,
+      "end": 453
+    },
+    {
+      "text": "031.555.0123",
+      "category": "fax",
+      "start": 500,
+      "end": 512
+    },
+    {
+      "text": "Samuel Moreau, MD",
+      "category": "name",
+      "start": 526,
+      "end": 543
+    },
+    {
+      "text": "MD838249",
+      "category": "license_number",
+      "start": 556,
+      "end": 564
+    },
+    {
+      "text": "1227016870",
+      "category": "other_unique_id",
+      "start": 569,
+      "end": 579
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Lou Gehrig's disease",
+      "start": 291,
+      "end": 311
+    },
+    {
+      "text": "atorvastatin",
+      "start": 368,
+      "end": 380
+    },
+    {
+      "text": "albuterol",
+      "start": 382,
+      "end": 391
+    }
+  ]
+}

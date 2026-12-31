@@ -1,0 +1,17 @@
+Northgate Community Hospital - LABORATORY REPORT
+Patient Name: FONTAINE, INGRID
+Medical Record #: E80439360
+Specimen collected: 12/16/1935 10:20
+Reported: May 27, 1975
+Ordering provider: Harold Stone, MD
+Accession #: PG09560006
+
+Test                  Result      Units      Reference
+Glucose               123         mg/dL      70-99
+Creatinine            0.12        mg/dL      0.6-1.3
+Hemoglobin A1c        6.7         %          <5.7
+TSH                   4.3         mIU/L      0.4-4.5
+
+Comments: Specimen slightly hemolyzed. Analyzer SN-LF405069. Results released to patient portal; login from 198.51.100.188.
+Lab director license CLD-28587.
+Copy to patient at 9319 Pemberly Street, Lakeside 85826-7266.

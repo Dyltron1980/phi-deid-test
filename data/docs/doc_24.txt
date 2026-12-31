@@ -1,0 +1,16 @@
+Saint Brigid Medical Center - LABORATORY REPORT
+Patient Name: WOODS, CAROL
+Medical Record #: 4863741
+Specimen collected: the 22nd of July 10:05
+Reported: 1948-11-11
+Ordering provider: Rosalind Gundersen, MD
+Accession #: TJ87378386
+
+Test                  Result      Units      Reference
+Glucose               129         mg/dL      70-99
+Creatinine            0.14        mg/dL      0.6-1.3
+Hemoglobin A1c        6.3         %          <5.7
+TSH                   1.8         mIU/L      0.4-4.5
+
+Comments: Specimen slightly hemolyzed. Analyzer SN-GJ107691. Results released to patient portal; login from 203.0.113.59.
+Lab director license CLD-87331.

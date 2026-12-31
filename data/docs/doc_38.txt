@@ -1,0 +1,11 @@
+5T BR1GID MED1CAL CENTER - DlSCHARGE 5UMMARY
+Patlent: Pearl Fields   
+ MRN: 935-2009
+D0B: 01/07/1931      Adm1t: 
+8/26/1975
+Addr: 6032 Sycamore Court  Ashland 62575-7270
+Te1: 515-555-0188    Fax; 391-555-0144
+Dx: Parkinson's disease, CHF. Meds: 
+furosemide, metoprolol.
+Pt  is 94 y/o, d1scharged 2/21/1990 to home w1th daughter Carol.
+F/u w1th Dr. Terrence Frost . Emaii: pearl_fields25@example.net

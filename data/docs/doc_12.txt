@@ -1,0 +1,9 @@
+PROGRESS NOTE
+Date of service: January 11, 1932   Time: 8:00
+Patient: Rose Hargrove   MRN 8328703   DOB Apr 26, 2012
+
+S: Rose reports continued fatigue over the past 3 weeks. Denies fever or chills. Symptoms are worse in the mornings. Takes metoprolol as prescribed.
+O: BP 147/80, HR 61, T 98.2 F. Lungs clear. Will recheck labs.
+A: Hashimoto's thyroiditis - stable. Hypertension - controlled.
+P: Continue current regimen. Return October 1. Patient asked to upload home readings to http://mychart.example.net/share/bwxhds.
+Patient email: rose.hargrove@example.org. Signed electronically by Harold Castellan.

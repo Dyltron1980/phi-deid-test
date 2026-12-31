@@ -1,0 +1,8 @@
+LAB   REP0RT   |   Lakeshore Regional Hospital
+NAME 
+WOODS LINDA   REC0RD 1220974
+C0LLECTED 05-05-90     D0B 10-27-76
+GLUC0SE 
+   1 4 2    mg/dL      CREAT 1.1
+ANALYZER  SER1AL BLZ0654240
+P H 0 T 0   0 N   F 1  L E :  full-face photo IMG_7949.jpg

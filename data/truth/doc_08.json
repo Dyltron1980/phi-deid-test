@@ -1,0 +1,83 @@
+{
+  "doc_id": "doc_08",
+  "type": "progress_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "15 Apr 2010",
+      "category": "date",
+      "start": 31,
+      "end": 42
+    },
+    {
+      "text": "Jack Gundersen",
+      "category": "name",
+      "start": 66,
+      "end": 80
+    },
+    {
+      "text": "V67551730",
+      "category": "mrn",
+      "start": 87,
+      "end": 96
+    },
+    {
+      "text": "the 16th of December",
+      "category": "date",
+      "start": 103,
+      "end": 123
+    },
+    {
+      "text": "Jack",
+      "category": "name",
+      "start": 128,
+      "end": 132
+    },
+    {
+      "text": "December 16",
+      "category": "date",
+      "start": 436,
+      "end": 447
+    },
+    {
+      "text": "www.example.com/records/zr5287",
+      "category": "url",
+      "start": 490,
+      "end": 520
+    },
+    {
+      "text": "Beatrice Pemberton, RN",
+      "category": "name",
+      "start": 529,
+      "end": 551
+    },
+    {
+      "text": "422.555.0189",
+      "category": "telephone",
+      "start": 569,
+      "end": 581
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "Denies",
+      "start": 182,
+      "end": 188
+    },
+    {
+      "text": "albuterol",
+      "start": 248,
+      "end": 257
+    },
+    {
+      "text": "Will",
+      "start": 317,
+      "end": 321
+    },
+    {
+      "text": "Hashimoto's thyroiditis",
+      "start": 339,
+      "end": 362
+    }
+  ]
+}

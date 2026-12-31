@@ -1,0 +1,297 @@
+{
+  "synthetic": true,
+  "seed": 20261231,
+  "documents": 41,
+  "identifiers_total": 580,
+  "identifiers_per_category": {
+    "name": 164,
+    "geographic": 61,
+    "date": 111,
+    "age_over_89": 13,
+    "telephone": 38,
+    "fax": 20,
+    "email": 15,
+    "ssn": 6,
+    "mrn": 28,
+    "health_plan_id": 20,
+    "account_number": 10,
+    "license_number": 17,
+    "vehicle_id": 5,
+    "device_id": 10,
+    "url": 21,
+    "ip_address": 15,
+    "biometric_id": 5,
+    "photo_reference": 5,
+    "other_unique_id": 16
+  },
+  "negatives_total": 123,
+  "safe_harbor_mapping": {
+    "name": "(A) Names",
+    "geographic": "(B) Geographic subdivisions smaller than a state",
+    "date": "(C) Dates (except year) directly related to an individual",
+    "age_over_89": "(C) Ages over 89",
+    "telephone": "(D) Telephone numbers",
+    "fax": "(E) Fax numbers",
+    "email": "(F) Email addresses",
+    "ssn": "(G) Social security numbers",
+    "mrn": "(H) Medical record numbers",
+    "health_plan_id": "(I) Health plan beneficiary numbers",
+    "account_number": "(J) Account numbers",
+    "license_number": "(K) Certificate/license numbers",
+    "vehicle_id": "(L) Vehicle identifiers and serial numbers, including license plates",
+    "device_id": "(M) Device identifiers and serial numbers",
+    "url": "(N) Web URLs",
+    "ip_address": "(O) IP addresses",
+    "biometric_id": "(P) Biometric identifiers",
+    "photo_reference": "(Q) Full-face photographs and comparable images",
+    "other_unique_id": "(R) Any other unique identifying number, characteristic or code"
+  },
+  "docs": [
+    {
+      "doc_id": "doc_01",
+      "type": "discharge_summary",
+      "identifiers": 24,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_02",
+      "type": "discharge_summary",
+      "identifiers": 22,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_03",
+      "type": "discharge_summary",
+      "identifiers": 24,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_04",
+      "type": "discharge_summary",
+      "identifiers": 24,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_05",
+      "type": "discharge_summary",
+      "identifiers": 24,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_06",
+      "type": "discharge_summary",
+      "identifiers": 25,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_07",
+      "type": "discharge_summary",
+      "identifiers": 24,
+      "negatives": 7
+    },
+    {
+      "doc_id": "doc_08",
+      "type": "progress_note",
+      "identifiers": 9,
+      "negatives": 4
+    },
+    {
+      "doc_id": "doc_09",
+      "type": "progress_note",
+      "identifiers": 9,
+      "negatives": 5
+    },
+    {
+      "doc_id": "doc_10",
+      "type": "progress_note",
+      "identifiers": 8,
+      "negatives": 5
+    },
+    {
+      "doc_id": "doc_11",
+      "type": "progress_note",
+      "identifiers": 11,
+      "negatives": 4
+    },
+    {
+      "doc_id": "doc_12",
+      "type": "progress_note",
+      "identifiers": 9,
+      "negatives": 4
+    },
+    {
+      "doc_id": "doc_13",
+      "type": "progress_note",
+      "identifiers": 11,
+      "negatives": 4
+    },
+    {
+      "doc_id": "doc_14",
+      "type": "progress_note",
+      "identifiers": 9,
+      "negatives": 4
+    },
+    {
+      "doc_id": "doc_15",
+      "type": "referral_letter",
+      "identifiers": 14,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_16",
+      "type": "referral_letter",
+      "identifiers": 15,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_17",
+      "type": "referral_letter",
+      "identifiers": 15,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_18",
+      "type": "referral_letter",
+      "identifiers": 16,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_19",
+      "type": "referral_letter",
+      "identifiers": 14,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_20",
+      "type": "referral_letter",
+      "identifiers": 15,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_21",
+      "type": "lab_report",
+      "identifiers": 11,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_22",
+      "type": "lab_report",
+      "identifiers": 12,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_23",
+      "type": "lab_report",
+      "identifiers": 11,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_24",
+      "type": "lab_report",
+      "identifiers": 9,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_25",
+      "type": "lab_report",
+      "identifiers": 14,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_26",
+      "type": "lab_report",
+      "identifiers": 9,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_27",
+      "type": "insurance_claim_letter",
+      "identifiers": 16,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_28",
+      "type": "insurance_claim_letter",
+      "identifiers": 18,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_29",
+      "type": "insurance_claim_letter",
+      "identifiers": 17,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_30",
+      "type": "insurance_claim_letter",
+      "identifiers": 16,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_31",
+      "type": "insurance_claim_letter",
+      "identifiers": 19,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_32",
+      "type": "insurance_claim_letter",
+      "identifiers": 17,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_33",
+      "type": "therapy_note",
+      "identifiers": 9,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_34",
+      "type": "therapy_note",
+      "identifiers": 10,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_35",
+      "type": "therapy_note",
+      "identifiers": 9,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_36",
+      "type": "therapy_note",
+      "identifiers": 10,
+      "negatives": 1
+    },
+    {
+      "doc_id": "doc_37",
+      "type": "therapy_note",
+      "identifiers": 12,
+      "negatives": 1
+    },
+    {
+      "doc_id": "doc_38",
+      "type": "ocr_messy",
+      "identifiers": 14,
+      "negatives": 3
+    },
+    {
+      "doc_id": "doc_39",
+      "type": "ocr_messy",
+      "identifiers": 6,
+      "negatives": 0
+    },
+    {
+      "doc_id": "doc_40",
+      "type": "ocr_messy",
+      "identifiers": 8,
+      "negatives": 2
+    },
+    {
+      "doc_id": "doc_41",
+      "type": "ocr_messy",
+      "identifiers": 11,
+      "negatives": 0
+    }
+  ]
+}

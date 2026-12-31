@@ -1,0 +1,9 @@
+PROGRESS NOTE
+Date of service: 2 Nov 1995   Time: 7:30
+Patient: Samuel Young   MRN D56759806   DOB 09-19-08
+
+S: Samuel reports continued fatigue over the past 3 weeks. Denies fever or chills. Symptoms are worse in the mornings. Takes amlodipine as prescribed.
+O: BP 112/74, HR 89, T 98.7 F. Lungs clear. Will recheck labs.
+A: Parkinson's disease - stable. Hypertension - controlled.
+P: Continue current regimen. Return June 20. Patient asked to upload home readings to https://portal.example.org/patients/366488.
+Interpreter ID INT-76088 used for the visit. Account #: 2048558335.

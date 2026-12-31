@@ -1,0 +1,17 @@
+Mercy Vale Medical Center - LABORATORY REPORT
+Patient Name: MOON, MARK
+Medical Record #: 3107529
+Specimen collected: 5 Aug 2014 9:20
+Reported: January 15
+Ordering provider: Eugene Black, MD
+Accession #: JH78418471
+
+Test                  Result      Units      Reference
+Glucose               117         mg/dL      70-99
+Creatinine            0.12        mg/dL      0.6-1.3
+Hemoglobin A1c        8.0         %          <5.7
+TSH                   1.3         mIU/L      0.4-4.5
+
+Comments: Specimen slightly hemolyzed. Analyzer SN-ZJ048808. Results released to patient portal; login from 198.51.100.4.
+Lab director license CLD-60483.
+Facial photograph front_facing_photo_166.jpg used for the ID badge. Unique tattoo on left forearm noted as identifying characteristic, ref TAT-8887.

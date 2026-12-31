@@ -1,0 +1,116 @@
+{
+  "doc_id": "doc_28",
+  "type": "insurance_claim_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "January 22, 1933",
+      "category": "date",
+      "start": 38,
+      "end": 54
+    },
+    {
+      "text": "Priya Woods",
+      "category": "name",
+      "start": 56,
+      "end": 67
+    },
+    {
+      "text": "2202 Harborview Terrace",
+      "category": "geographic",
+      "start": 68,
+      "end": 91
+    },
+    {
+      "text": "Millbrook",
+      "category": "geographic",
+      "start": 92,
+      "end": 101
+    },
+    {
+      "text": "27923-5890",
+      "category": "geographic",
+      "start": 106,
+      "end": 116
+    },
+    {
+      "text": "L9774026085",
+      "category": "health_plan_id",
+      "start": 129,
+      "end": 140
+    },
+    {
+      "text": "GRP-608147",
+      "category": "health_plan_id",
+      "start": 155,
+      "end": 165
+    },
+    {
+      "text": "CLM853189011",
+      "category": "account_number",
+      "start": 180,
+      "end": 192
+    },
+    {
+      "text": "19 Oct 2015",
+      "category": "date",
+      "start": 210,
+      "end": 221
+    },
+    {
+      "text": "Priya",
+      "category": "name",
+      "start": 228,
+      "end": 233
+    },
+    {
+      "text": "52060163495",
+      "category": "account_number",
+      "start": 391,
+      "end": 402
+    },
+    {
+      "text": "VOICE-61083",
+      "category": "biometric_id",
+      "start": 432,
+      "end": 443
+    },
+    {
+      "text": "SUBJ-7793",
+      "category": "other_unique_id",
+      "start": 476,
+      "end": 485
+    },
+    {
+      "text": "+1 250 555 0111",
+      "category": "telephone",
+      "start": 535,
+      "end": 550
+    },
+    {
+      "text": "593-555-0164",
+      "category": "fax",
+      "start": 569,
+      "end": 581
+    },
+    {
+      "text": "www.example.com/records/ml3931",
+      "category": "url",
+      "start": 592,
+      "end": 622
+    },
+    {
+      "text": "claims59@example.com",
+      "category": "email",
+      "start": 643,
+      "end": 663
+    },
+    {
+      "text": "Eugene Brennan",
+      "category": "name",
+      "start": 677,
+      "end": 691
+    }
+  ],
+  "negatives_not_phi": []
+}

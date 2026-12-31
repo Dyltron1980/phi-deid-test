@@ -1,0 +1,74 @@
+{
+  "doc_id": "doc_36",
+  "type": "therapy_note",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "Ingrid Okafor",
+      "category": "name",
+      "start": 48,
+      "end": 61
+    },
+    {
+      "text": "October 14",
+      "category": "date",
+      "start": 71,
+      "end": 81
+    },
+    {
+      "text": "Rosalind Hollingsworth, LCSW",
+      "category": "name",
+      "start": 96,
+      "end": 124
+    },
+    {
+      "text": "Ingrid",
+      "category": "name",
+      "start": 126,
+      "end": 132
+    },
+    {
+      "text": "Dolores",
+      "category": "name",
+      "start": 192,
+      "end": 199
+    },
+    {
+      "text": "Ingrid",
+      "category": "name",
+      "start": 266,
+      "end": 272
+    },
+    {
+      "text": "198.51.100.110",
+      "category": "ip_address",
+      "start": 414,
+      "end": 428
+    },
+    {
+      "text": "H35246903",
+      "category": "license_number",
+      "start": 463,
+      "end": 472
+    },
+    {
+      "text": "March 25",
+      "category": "date",
+      "start": 533,
+      "end": 541
+    },
+    {
+      "text": "(933) 555-0130",
+      "category": "telephone",
+      "start": 552,
+      "end": 566
+    }
+  ],
+  "negatives_not_phi": [
+    {
+      "text": "hope",
+      "start": 291,
+      "end": 295
+    }
+  ]
+}

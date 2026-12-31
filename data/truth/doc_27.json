@@ -1,0 +1,104 @@
+{
+  "doc_id": "doc_27",
+  "type": "insurance_claim_letter",
+  "synthetic": true,
+  "identifiers": [
+    {
+      "text": "January 8, 2021",
+      "category": "date",
+      "start": 38,
+      "end": 53
+    },
+    {
+      "text": "Rosalind Bishop",
+      "category": "name",
+      "start": 55,
+      "end": 70
+    },
+    {
+      "text": "9083 Larkspur Lane",
+      "category": "geographic",
+      "start": 71,
+      "end": 89
+    },
+    {
+      "text": "Glenwood",
+      "category": "geographic",
+      "start": 90,
+      "end": 98
+    },
+    {
+      "text": "17974",
+      "category": "geographic",
+      "start": 103,
+      "end": 108
+    },
+    {
+      "text": "H8014893272",
+      "category": "health_plan_id",
+      "start": 121,
+      "end": 132
+    },
+    {
+      "text": "GRP-575260",
+      "category": "health_plan_id",
+      "start": 147,
+      "end": 157
+    },
+    {
+      "text": "CLM409026696",
+      "category": "account_number",
+      "start": 172,
+      "end": 184
+    },
+    {
+      "text": "August 5, 1988",
+      "category": "date",
+      "start": 202,
+      "end": 216
+    },
+    {
+      "text": "Rosalind",
+      "category": "name",
+      "start": 223,
+      "end": 231
+    },
+    {
+      "text": "919919321",
+      "category": "ssn",
+      "start": 406,
+      "end": 415
+    },
+    {
+      "text": "+1 187 555 0150",
+      "category": "telephone",
+      "start": 490,
+      "end": 505
+    },
+    {
+      "text": "379-555-0127",
+      "category": "fax",
+      "start": 524,
+      "end": 536
+    },
+    {
+      "text": "https://example.org/~ferreira",
+      "category": "url",
+      "start": 547,
+      "end": 576
+    },
+    {
+      "text": "claims75@example.com",
+      "category": "email",
+      "start": 597,
+      "end": 617
+    },
+    {
+      "text": "Priya Delgado",
+      "category": "name",
+      "start": 631,
+      "end": 644
+    }
+  ],
+  "negatives_not_phi": []
+}
